@@ -1,0 +1,242 @@
+#applications .heading {
+  max-width: none;
+  margin-bottom: clamp(24px, 2.4vw, 36px);
+}
+#applications .heading p {
+  max-width: 900px;
+  text-wrap: balance;
+}
+.transferPlayer {
+  position: relative;
+}
+.transferViews {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 1.55vw, 24px);
+}
+.transferView {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 15px;
+}
+.transferView video,
+.transferHit {
+  grid-area: 1 / 1;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+}
+.transferView video {
+  background: #111c2c;
+  object-fit: contain;
+}
+.transferHit {
+  position: relative;
+  box-shadow: inset 0 0 0 1px #10203c12;
+}
+.transferHit:hover {
+  box-shadow: inset 0 0 0 2px #3777f8b3;
+}
+.transferView figcaption,
+.transferControls,
+.transferPlay,
+.transferExpand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.transferView figcaption {
+  gap: 9px;
+  font-size: clamp(15px, 1.35vw, 19px);
+  font-weight: 560;
+  letter-spacing: -0.025em;
+  line-height: 1.35;
+  text-align: center;
+  text-wrap: balance;
+}
+.transferView figcaption svg {
+  color: var(--blue);
+  width: 1.14em;
+  height: 1.14em;
+  flex: none;
+}
+.transferControls {
+  margin-top: 26px;
+  gap: clamp(12px, 1.5vw, 22px);
+  padding: 11px 15px 11px 11px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--ink);
+}
+.transferPlay {
+  gap: 8px;
+  width: 124px;
+  height: 42px;
+  flex: none;
+  background: var(--blue);
+  color: white;
+  font-size: 14px;
+  font-weight: 550;
+  border-radius: 10px;
+}
+.transferPlay:hover {
+  background: #104cc7;
+}
+.transferTime {
+  font: 13px/1 var(--mono);
+  white-space: nowrap;
+}
+.transferTime span {
+  color: var(--gray);
+}
+.transferControls input {
+  appearance: none;
+  flex: 1;
+  min-width: 0;
+  height: 32px;
+  padding: 0;
+  margin: 0;
+  background: linear-gradient(to right, var(--blue) var(--progress), #ced8e7 var(--progress)) center / 100%
+    5px no-repeat;
+  touch-action: pan-y;
+}
+.transferControls input::-webkit-slider-thumb {
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  border: 2px solid white;
+  background: var(--blue);
+  box-shadow: 0 1px 5px #1f417553;
+  border-radius: 50%;
+}
+.transferControls input::-moz-range-thumb {
+  background: var(--blue);
+  border: 2px solid white;
+  box-shadow: 0 1px 5px #1f417553;
+}
+.transferSpeed {
+  display: grid;
+  align-items: center;
+}
+.transferSpeed > * {
+  grid-area: 1 / 1;
+}
+.transferSpeed select {
+  appearance: none;
+  background: none;
+  border: none;
+  font-weight: 560;
+  padding: 10px 24px 10px 6px;
+  text-align: center;
+}
+.transferSpeed svg {
+  pointer-events: none;
+  justify-self: end;
+  margin-right: 4px;
+}
+.transferExpand {
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+}
+.transferExpand:hover,
+.transferSpeed select:hover {
+  color: var(--blue);
+  background: #e3ecfa;
+}
+.transferStatus {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  max-width: 90%;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #0e192ae0;
+  color: #fff;
+  font-size: 14px;
+  text-align: center;
+  pointer-events: none;
+}
+.transferPlayer:fullscreen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  background: #0a111e;
+  padding: 2vw;
+  overflow: auto;
+}
+.transferPlayer:fullscreen .transferView video,
+.transferPlayer:fullscreen .transferHit {
+  max-height: calc(100dvh - 160px);
+}
+.transferPlayer:fullscreen figcaption svg {
+  color: #85b4ff;
+}
+@media (max-width: 680px) {
+  #applications h2 {
+    font-size: min(7.35vw, 36px);
+  }
+  .transferViews {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .transferView {
+    gap: 9px;
+  }
+  .transferView video,
+  .transferHit {
+    border-radius: 12px;
+  }
+  .transferView figcaption {
+    font-size: clamp(13px, 3.65vw, 16px);
+    gap: 6px;
+  }
+  .transferControls {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    gap: 0 5px;
+    margin-top: 16px;
+    padding: 0 8px 8px;
+    border-radius: 12px;
+  }
+  .transferControls input {
+    grid-area: 1 / 1 / 2 / -1;
+    width: 100%;
+  }
+  .transferPlay {
+    width: 94px;
+    height: 36px;
+    gap: 5px;
+    font-size: 12px;
+  }
+  .transferTime {
+    font-size: 11px;
+    text-align: center;
+  }
+  .transferSpeed select {
+    padding: 9px 18px 9px 2px;
+    font-size: 12px;
+  }
+  .transferExpand {
+    width: 32px;
+    height: 36px;
+  }
+  .transferPlayer:fullscreen .transferView video,
+  .transferPlayer:fullscreen .transferHit {
+    max-height: calc(50dvh - 105px);
+  }
+}
+@media (orientation: landscape) and (max-width: 680px),
+  (min-width: 530px) and (max-width: 680px) and (max-height: 780px) {
+  .transferViews {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .transferPlayer:fullscreen .transferView video,
+  .transferPlayer:fullscreen .transferHit {
+    max-height: calc(100dvh - 180px);
+  }
+}

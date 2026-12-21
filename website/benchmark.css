@@ -1,0 +1,416 @@
+.benchmark {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(450px, 1fr);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 5px 18px #16244b04;
+}
+.chart {
+  /* Reserve the plot while results load so the following video section stays in place. */
+  min-height: 386px;
+  padding: 24px 28px 22px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--line);
+}
+.chartHead strong,
+.axis {
+  font-size: 14px;
+  font-weight: 600;
+}
+.chartHead span {
+  color: var(--gray);
+  font-size: 13px;
+}
+.axis {
+  text-align: center;
+}
+.plot {
+  flex: 1;
+  min-height: 242px;
+  position: relative;
+  margin: 26px 15px 44px 43px;
+  background:
+    linear-gradient(#e5eaf1 1px, transparent 1px), linear-gradient(90deg, #e5eaf1 1px, transparent 1px);
+  background-size: 25% 25%;
+  box-shadow: inset -1px -1px 0 #e5eaf1;
+  border-bottom: 1px solid #b6c2d6;
+  border-left: 1px solid #b6c2d6;
+}
+.xl,
+.yl {
+  color: var(--gray);
+  position: absolute;
+  font: 12px var(--mono);
+}
+.xl {
+  top: calc(100% + 11px);
+  transform: translateX(-50%);
+}
+.yl {
+  right: calc(100% + 10px);
+  transform: translateY(50%);
+}
+.projection {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-top: 1px dashed var(--accent);
+  border-right: 1px dashed var(--accent);
+  opacity: 0.5;
+  pointer-events: none;
+  transition:
+    height 0.28s,
+    width 0.28s;
+}
+.methodPoint {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  transform: translate(-50%, -50%);
+  transition:
+    left 0.36s ease,
+    top 0.36s ease;
+  border-radius: 50%;
+}
+.marker {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  flex: none;
+  background-color: var(--point);
+  border-radius: 2px;
+}
+.marker.diamond {
+  transform: rotate(45deg) scale(0.93);
+}
+.marker.circle {
+  border-radius: 50%;
+}
+.marker.hexagon {
+  clip-path: polygon(0 50%, 25% 6%, 75% 6%, 100% 50%, 75% 94%, 25% 94%);
+  scale: 1.16;
+}
+.marker.cross {
+  clip-path: polygon(
+    34% 0,
+    66% 0,
+    66% 34%,
+    100% 34%,
+    100% 66%,
+    66% 66%,
+    66% 100%,
+    34% 100%,
+    34% 66%,
+    0 66%,
+    0 34%,
+    34% 34%
+  );
+  scale: 1.18;
+}
+.methodPoint i {
+  width: 14px;
+  height: 14px;
+  box-shadow: 0 0 0 2px white;
+}
+.methodPoint.active,
+.methodPoint:hover,
+.methodPoint:focus-visible {
+  z-index: 2;
+}
+.methodPoint.active::before,
+.methodPoint:hover::before {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  background: color-mix(in srgb, var(--point) 12%, white);
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--point) 32%, white);
+}
+.methodPoint.active i,
+.methodPoint:hover i {
+  position: relative;
+  box-shadow: none;
+}
+.pointName {
+  visibility: hidden;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  font-size: 13px;
+  font-weight: 550;
+  white-space: nowrap;
+  letter-spacing: -0.018em;
+  padding: 2px 4px;
+  background: #fffffff2;
+  border-radius: 4px;
+  color: #33415b;
+  pointer-events: none;
+}
+.methodPoint.active .pointName,
+.methodPoint:hover .pointName {
+  color: var(--point);
+  font-weight: 650;
+}
+.benchReadout {
+  min-width: 0;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.benchmark table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 2px;
+  font-size: 15px;
+  letter-spacing: -0.015em;
+  text-align: right;
+  white-space: nowrap;
+}
+.benchmark th,
+.benchmark td {
+  font-weight: 500;
+  padding: 0 9px;
+}
+.benchmark th:first-child {
+  text-align: left;
+  padding-left: 12px;
+}
+.benchmark :is(td, th):last-child {
+  padding-right: 12px;
+}
+.benchmark thead th {
+  color: #475873;
+  font-size: 14px;
+  font-weight: 580;
+  height: 35px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.benchmark tbody tr {
+  cursor: pointer;
+  height: 50px;
+}
+.benchmark tbody th {
+  border-radius: 8px 0 0 8px;
+}
+.benchmark tbody tr td:last-child {
+  border-radius: 0 8px 8px 0;
+}
+.methodCell {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.methodLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 38px;
+  font-weight: 590;
+  letter-spacing: -0.02em;
+  text-underline-offset: 3px;
+  border-radius: 4px;
+}
+.methodLink svg {
+  color: #76869d;
+  flex-shrink: 0;
+}
+.methodLink:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  color: var(--blue);
+}
+.methodLink:is(:hover, :focus-visible) svg,
+.benchmark tbody .active .methodLink svg {
+  color: inherit;
+}
+.benchmark td {
+  font-variant-numeric: tabular-nums;
+}
+.benchmark tbody .active > * {
+  background: color-mix(in srgb, var(--point) 8%, white);
+}
+.benchmark tbody .active .methodLink {
+  color: var(--point);
+}
+.benchmarkUpdate {
+  margin-top: 10px;
+  padding: 13px 10px 0;
+  border-top: 1px solid var(--line);
+  font-size: clamp(12px, 1.02vw, 13px);
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.benchmarkSummary {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--ink);
+  font-size: clamp(13px, 1.08vw, 15px);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.benchmarkSummary strong {
+  color: var(--blue);
+  font-weight: 650;
+}
+@media (max-width: 1180px) {
+  .benchReadout {
+    padding-inline: 14px;
+  }
+  .chart {
+    padding-inline: 20px;
+  }
+  .benchmark th,
+  .benchmark td {
+    padding-inline: 5px;
+  }
+  .benchmark table {
+    font-size: 14px;
+  }
+  .benchmarkUpdate {
+    font-size: 12px;
+    padding-inline: 4px;
+  }
+}
+@media (max-width: 925px) {
+  .benchmark {
+    grid-template-columns: 100%;
+  }
+  .chart {
+    min-height: 420px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .plot {
+    min-height: 270px;
+  }
+  .benchReadout {
+    padding: 18px 20px;
+  }
+  .benchmark table {
+    font-size: 15px;
+  }
+  .benchmarkUpdate {
+    font-size: 13px;
+  }
+}
+@media (max-width: 560px) {
+  .resultsTop {
+    margin-bottom: 15px;
+  }
+  .resultsTop .tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+  }
+  .resultsTop .tabs button {
+    padding-inline: 5px;
+  }
+  .chart {
+    min-height: 399px;
+    padding: 18px 13px;
+  }
+  .plot {
+    margin: 22px 13px 38px 35px;
+    min-height: 270px;
+  }
+  .xl,
+  .yl {
+    font-size: 10px;
+  }
+  .yl {
+    right: calc(100% + 6px);
+  }
+  .pointName,
+  .chartHead span,
+  .benchmarkUpdate {
+    font-size: 12px;
+  }
+  .benchReadout {
+    padding: 14px 8px 16px;
+  }
+  .benchmark table {
+    font-size: clamp(12px, 3.3vw, 14px);
+  }
+  .benchmark thead th {
+    font-size: clamp(12px, 3vw, 13px);
+  }
+  .benchmark tbody tr {
+    height: 44px;
+  }
+  .benchmark th,
+  .benchmark td {
+    padding-inline: 2px;
+  }
+  .benchmark th:first-child {
+    padding-left: 6px;
+  }
+  .benchmark :is(td, th):last-child {
+    padding-right: 6px;
+  }
+  .methodCell {
+    gap: 6px;
+  }
+  .methodLink {
+    gap: 2px;
+  }
+  .methodLink svg {
+    width: 12px;
+  }
+  .benchmark tbody i {
+    width: 8px;
+    height: 8px;
+  }
+}
+@media (max-width: 389px) {
+  .methodLink svg {
+    display: none;
+  }
+  .methodLink {
+    text-decoration: underline;
+    text-decoration-color: #bdcce1;
+  }
+  .methodCell {
+    gap: 4px;
+  }
+  .benchmark th:first-child {
+    padding-left: 3px;
+  }
+  .benchmark :is(td, th):last-child {
+    padding-right: 3px;
+  }
+}
+@media (max-width: 360px) {
+  .benchmark {
+    margin-inline: -8px;
+  }
+  .benchReadout {
+    padding-inline: 6px;
+  }
+  .benchmark th,
+  .benchmark td {
+    padding-inline: 1px;
+  }
+}
+#results .heading p {
+  text-wrap: balance;
+}
+#results .heading a {
+  font-weight: 550;
+  color: var(--blue);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+#results .heading a:hover {
+  text-decoration-thickness: 2px;
+}
+.benchmarkEmpty {
+  margin: auto;
+  text-align: center;
+  color: var(--gray);
+}
