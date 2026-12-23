@@ -74,20 +74,20 @@ const names = {
   Lid: 'Storage lid',
 }
 const accessLabel = {
-  Washer_portal: ['Open washer door', '打开洗衣机门'],
-  Dryer_portal: ['Open dryer door', '打开烘干机门'],
-  Dust_cover: ['Lift turntable cover', '掀开唱机防尘罩'],
-  Cold_door_1: ['Open freezer door', '打开冷冻室门'],
-  Cold_door_2: ['Open fridge door', '打开冷藏室门'],
-  Oven_glass: ['Open oven door', '打开烤箱门'],
+  Washer_portal: 'Open washer door',
+  Dryer_portal: 'Open dryer door',
+  Dust_cover: 'Lift turntable cover',
+  Cold_door_1: 'Open freezer door',
+  Cold_door_2: 'Open fridge door',
+  Oven_glass: 'Open oven door',
 }
 const clothLabels = {
-  area_rug:['Rug','地毯'], roman_shade:['Roman blind','罗马帘'], curtain:['Curtain','窗帘'],
-  back_cushion:['Back cushion','靠背软垫'], pillow:['Pillow','枕头'], seat_pad:['Seat cushion','座垫'],
-  head_pad:['Padded headboard','床头软包'], arm_pad:['Arm pad','扶手软垫'], deck_foam:['Seat foundation','沙发底垫'], mattress:['Mattress','床垫'],
-  turned_sheet:['Folded sheet','翻折床单'], sheet:['Sheet','床单'], knit_throw:['Knit throw','针织毯'],
-  wool_throw:['Wool blanket','羊毛毯'], duvet:['Duvet','被子'], coverlet:['Coverlet','床罩'],
-  throw:['Throw blanket','盖毯'], bedspread:['Bed runner','床尾毯'],
+  area_rug:'Rug', roman_shade:'Roman blind', curtain:'Curtain',
+  back_cushion:'Back cushion', pillow:'Pillow', seat_pad:'Seat cushion',
+  head_pad:'Padded headboard', arm_pad:'Arm pad', deck_foam:'Seat foundation', mattress:'Mattress',
+  turned_sheet:'Folded sheet', sheet:'Sheet', knit_throw:'Knit throw',
+  wool_throw:'Wool blanket', duvet:'Duvet', coverlet:'Coverlet',
+  throw:'Throw blanket', bedspread:'Bed runner',
 }
 function readable(k) {
   if (!k) return ''
@@ -107,7 +107,7 @@ function display(q, b) {
 }
 const empty = { time: 0, duration: 0, playing: false, q: 0, command: 0, holding: false }
 
-function Parts({ api, selected, displayName, cn }) {
+function Parts({ api, selected, displayName }) {
   const choices = useMemo(() => {
     const fabrics = []
     const out = [[], []]
@@ -120,18 +120,18 @@ function Parts({ api, selected, displayName, cn }) {
     const groups = out.map((items, i) => (
       <optgroup
         key={i}
-        label={(cn ? (i ? '自由物体' : '可动关节') : i ? 'Free objects' : 'Joints') + ' · ' + items.length}
+        label={(i ? 'Free objects' : 'Joints') + ' · ' + items.length}
       >
         {items}
       </optgroup>
     ))
     if (fabrics.length) groups.unshift(
-      <optgroup key="fabrics" label={(cn ? '柔性织物' : 'Flexible fabrics') + ' · ' + fabrics.length}>
+      <optgroup key="fabrics" label={'Flexible fabrics' + ' · ' + fabrics.length}>
         {fabrics}
       </optgroup>,
     )
     return groups
-  }, [api, displayName, cn])
+  }, [api, displayName])
   return (
     <div className="d15-select">
       <select
@@ -143,7 +143,7 @@ function Parts({ api, selected, displayName, cn }) {
         }}
       >
         {!selected.kg && (
-          <option value={selected.focusKey}>{clothLabels[selected.role]?.[cn ? 1 : 0] || displayName(selected.focusKey)}</option>
+          <option value={selected.focusKey}>{clothLabels[selected.role] || displayName(selected.focusKey)}</option>
         )}
         {choices}
       </select>
@@ -152,8 +152,7 @@ function Parts({ api, selected, displayName, cn }) {
   )
 }
 
-export default function Viewer({ room, poster, close, cn = false, displayName = readable, hidePressureTest = false }) {
-  const text = (en, zh) => (cn ? zh : en)
+export default function Viewer({ room, poster, close, displayName = readable, hidePressureTest = false }) {
   const host = useRef(null),
     stage = useRef(null)
   const [attempt, reload] = useState(0)
@@ -189,7 +188,7 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
       history.replaceState(history.state, '', url)
     }
     function onLost() {
-      fail(text('Your browser paused the 3D view. Reload to resume.', '浏览器暂停了三维视图，请重新加载。'))
+      fail('Your browser paused the 3D view. Reload to resume.')
       ctl.abort()
     }
     async function start() {
@@ -216,7 +215,7 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
             const name = replay === 'first' ? room.first : replay
             if (actions.includes(name)) result.action(name)
             else onMode('live')
-          } else if (q.get('part') && q.get('scene') === room.id && (cn || result.parts.some(b=>b.fabric && b.name===q.get('part')))) {
+          } else if (q.get('part') && q.get('scene') === room.id && (result.parts.some(b=>b.fabric && b.name===q.get('part')))) {
             result.inspect(q.get('part'))
           }
         }
@@ -224,10 +223,7 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
         if (!signal.aborted) {
           console.warn(e)
           fail(
-            text(
-              'Could not load the interactive scene. Check WebGL 2 and your connection, then try again.',
-              '交互场景加载失败，请确认浏览器支持 WebGL 2，并检查本地服务。',
-            ),
+            'Could not load the interactive scene. Check WebGL 2 and your connection, then try again.',
           )
           ctl.abort()
         }
@@ -238,7 +234,7 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
       cancelAnimationFrame(id)
       ctl.abort()
     }
-  }, [room, attempt, hidePressureTest, cn])
+  }, [room, attempt, hidePressureTest])
   useEffect(() => {
     const f = () => fullscreen(document.fullscreenElement === stage.current)
     document.addEventListener('fullscreenchange', f)
@@ -254,20 +250,19 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
   const cloth = part?.fabric
   const held = !!cloth && sample.lift === cloth
   const liftHeight = held ? (sample.height > 0 ? '+' : '') + sample.height + ' cm' : ''
-  const clothAction = held ? text('Release','松开') : text('Lift fabric','提起织物')
+  const clothAction = held ? 'Release' : 'Lift fabric'
   const fixedSurface = part && !part.kg && part.focusKey
-  const selection = part?.focusKey && clothLabels[part.role]?.[cn ? 1 : 0]
-  const layered = part?.focusKey && (part.role === 'deck_foam' || part.role === 'mattress')
+  const selection = part?.focusKey && clothLabels[part.role]
   const returning = j && Math.abs(sample.q) > 0.31 * Math.abs(part.open)
   const jointAction = returning
-    ? text('Return', '复位')
+    ? 'Return'
     : j?.spin
-      ? text('Rotate', '转动')
+      ? 'Rotate'
       : part?.name === 'Jib'
-        ? text('Raise arm', '抬起吊臂')
+        ? 'Raise arm'
         : j?.slide
-          ? text('Slide', '推拉')
-          : text('Turn', '转动')
+          ? 'Slide'
+          : 'Turn'
   const goLive = () => {
     const keepDetail = !live && ['Press','Lift','Quilt_lift'].includes(clip)
     api.live()
@@ -292,13 +287,13 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
               <>
                 <span>{error}</span>
                 <button className="btn" onClick={() => reload((n) => n + 1)}>
-                  <RotateCcw size={15} /> {text('Try again', '重试')}
+                  <RotateCcw size={15} /> Try again
                 </button>
               </>
             ) : (
               <>
                 <span aria-live="polite">
-                  {text('Loading', '正在载入')} {room.title.toLowerCase()} · {Math.floor(progress * 100)}%
+                  Loading {room.title.toLowerCase()} · {Math.floor(progress * 100)}%
                 </span>
                 <progress value={progress} max="1" />
               </>
@@ -309,7 +304,7 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
             <div className="d15-toolbox">
               <button
                 className="icon"
-                title={text('Match input camera (1)', '回到输入视角 (1)')}
+                title={'Match input camera (1)'}
                 aria-label="Input camera"
                 onClick={() => api.home()}
               >
@@ -317,7 +312,7 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
               </button>
               <button
                 className="icon"
-                title={text('View from above (2)', '俯视 (2)')}
+                title={'View from above (2)'}
                 aria-label="View from above"
                 onClick={() => api.home('plan')}
               >
@@ -326,7 +321,7 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
               {live && (
                 <button
                   className="icon"
-                  title={text('Focus selection (F)', '聚焦所选物体 (F)')}
+                  title={'Focus selection (F)'}
                   aria-label="Focus selection"
                   onClick={() => api.frame()}
                 >
@@ -336,7 +331,7 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
               {document.fullscreenEnabled && (
                 <button
                   className="icon"
-                  title={text('Full screen', '全屏')}
+                  title={'Full screen'}
                   aria-label={full ? 'Exit full screen' : 'Full screen'}
                   onClick={zoom}
                 >
@@ -347,7 +342,7 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
             <div className="d15-hud" data-part={live ? part.focusKey || part.name : undefined}>
               {live && held ? displayName(cloth) + '  ·  ' + liftHeight : live
                 ? hover
-                  ? (clothLabels[hover.role]?.[cn?1:0] || displayName(hover.name))
+                  ? (clothLabels[hover.role] || displayName(hover.name))
                   : selection || displayName(part.name)
                 : 'Isaac Sim · ' + displayName(clip)}
             </div>
@@ -357,13 +352,13 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
                   {live
                     ? j
                       ? jointAction
-                      : cloth ? clothAction : text('Push', '推动')
+                      : cloth ? clothAction : 'Push'
                     : sample.playing
-                      ? text('Pause', '暂停')
-                      : text('Play', '播放')}
+                      ? 'Pause'
+                      : 'Play'}
                 </button>
                 <button className="btn" onClick={() => api.reset()}>
-                  {text('Reset', '重置')}
+                  Reset
                 </button>
               </div>
             )}
@@ -372,15 +367,15 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
       </div>
       <div className="details">
         <button className="exitScene d15-back" onClick={close}>
-          <ArrowLeft size={16} /> {text('Back to compare', '返回对比')}
+          <ArrowLeft size={16} /> Back to compare
         </button>
         <h3>{room.title}</h3>
         <div className="tabs d15-modes">
           <button aria-pressed={live} disabled={!ready} onClick={goLive}>
-            {text('Live physics', '实时交互')}
+            Live physics
           </button>
           <button aria-pressed={!live} disabled={!ready} onClick={() => api.action(clip)}>
-            {text('Isaac Sim replay', 'Isaac Sim 回放')}
+            Isaac Sim replay
           </button>
         </div>
         {ready ? (
@@ -390,25 +385,25 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
                 <span>
                   {j
                     ? j.slide
-                      ? text('Prismatic joint', '直线关节')
-                      : text('Revolute joint', '旋转关节')
-                    : cloth ? text('Flexible fabric', '柔性织物')
-                    : fixedSurface ? text('Attached fabric', '附着织物')
-                      : part.focusKey && part.focusKey !== part.name ? text('Furniture frame', '所在框架')
-                      : text('Free object', '自由物体')}
+                      ? 'Prismatic joint'
+                      : 'Revolute joint'
+                    : cloth ? 'Flexible fabric'
+                    : fixedSurface ? 'Attached fabric'
+                      : part.focusKey && part.focusKey !== part.name ? 'Furniture frame'
+                      : 'Free object'}
                 </span>
                 <output>
                   {j
                     ? display(sample.q, part)
                     : held ? liftHeight
                     : fixedSurface
-                      ? text('Drag surface', '拖动表面')
+                      ? 'Drag surface'
                       : part.kg < 1
                         ? Math.round(part.kg * 1000) + ' g'
                         : +part.kg.toFixed(2) + ' kg'}
                 </output>
               </div>
-              <Parts api={api} selected={part} cn={cn} displayName={displayName} />
+              <Parts api={api} selected={part} displayName={displayName} />
               {j && (
                 <input
                   className="d15-slider"
@@ -428,53 +423,36 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
                   {j
                     ? jointAction
                     : part.name === 'Cue_ball'
-                      ? text('Break shot', '开球')
-                      : cloth ? clothAction : text('Push', '推动')}
+                      ? 'Break shot'
+                      : cloth ? clothAction : 'Push'}
                 </button>
                 {j && (
                   <button className="btn" disabled={!sample.holding} onClick={() => api.release()}>
-                    {text('Release', '松开')}
+                    Release
                   </button>
                 )}
                 <button className="btn" data-d15="reset" onClick={() => api.reset()}>
                   <RotateCcw />
-                  {text('Reset', '重置')}
+                  Reset
                 </button>
               </div>
               {sample.cover ? (
                 <div className="d15-controls">
                   <button className="btn" data-d15="access" onClick={() => api.openCover()}>
-                    {accessLabel[sample.cover][cn ? 1 : 0]}
+                    {accessLabel[sample.cover]}
                   </button>
                 </div>
               ) : (
                 <p>
-                  {cloth ? text(
-                    'Drag any point to lift and fold the fabric. Release to let it fall. Shift-drag to slide it across the surface.',
-                    '拖动任意位置提起布料，松手让它自然落下。按住 Shift 可沿支撑面移动。'
-                  ) : cn && layered ? '床垫或底垫可能被盖住。先拖开上层织物，或单独查看受力形变。' : room.flex ? text(
-                    'Press or pull fabric. Shift-drag to move its frame or rail. Drag empty space to orbit, scroll to zoom.',
-                    '按住或拖动布面，松手看回弹。按住 Shift 拖动支架或帘轨。拖动空白处旋转，滚轮缩放。',
-                  ) : text(
-                    'Drag an object to move it. Drag empty space to orbit, or scroll to zoom. Double-click a part to focus.',
-                    '拖动物体即可移动。拖动空白处旋转视角，滚轮缩放，双击物体聚焦。',
-                  )}
+                  {cloth ? 'Drag any point to lift and fold the fabric. Release to let it fall. Shift-drag to slide it across the surface.' : room.flex ? 'Press or pull fabric. Shift-drag to move its frame or rail. Drag empty space to orbit, scroll to zoom.' : 'Drag an object to move it. Drag empty space to orbit, or scroll to zoom. Double-click a part to focus.'}
                 </p>
               )}
-              {cn && part.focusKey && (
-                <div className="d15-controls">
-                  <a className="btn" data-d15="field" target="_blank" rel="noopener"
-                     href={'./report/actors.html?field=1&measure=1#'+room.id+'/'+encodeURIComponent(part.focusKey)}>
-                    单独查看实测形变 ↗
-                  </a>
-                </div>
-              )}
-              <small className="sceneStatus">{cloth ? text('XPBD cloth · MuJoCo rigid bodies', 'XPBD 布料 · MuJoCo 刚体') : room.flex ? text('MuJoCo · Live · approximate elasticity', 'MuJoCo · 实时交互 · 弹性近似') : text('MuJoCo · Live in your browser', 'MuJoCo · 浏览器实时仿真')}</small>
+              <small className="sceneStatus">{cloth ? 'XPBD cloth · MuJoCo rigid bodies' : room.flex ? 'MuJoCo · Live · approximate elasticity' : 'MuJoCo · Live in your browser'}</small>
             </>
           ) : (
             <>
               <div className="d15-caption">
-                <span>{text('Recorded motion', '动作回放')}</span>
+                <span>Recorded motion</span>
                 <output>
                   {format(sample.time)} / {format(sample.duration)}
                 </output>
@@ -504,12 +482,12 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
                   {sample.playing ? (
                     <>
                       <Pause />
-                      {text('Pause', '暂停')}
+                      Pause
                     </>
                   ) : (
                     <>
                       <Play />
-                      {text('Play', '播放')}
+                      Play
                     </>
                   )}
                 </button>
@@ -529,13 +507,10 @@ export default function Viewer({ room, poster, close, cn = false, displayName = 
                 </div>
               </div>
               <p>
-                {text(
-                  'Scrub the recording or orbit around the moving parts. Return to live physics to move them yourself.',
-                  '拖动时间轴逐帧查看，拖动画面旋转视角。切换到实时交互后，可自己移动物体。',
-                )}
+                Scrub the recording or orbit around the moving parts. Return to live physics to move them yourself.
               </p>
               <small className="sceneStatus">
-                Isaac Sim 6.0 · {['Press','Lift','Quilt_lift'].includes(clip) ? text('FEM · 24 fps', '柔性回放 · 24 帧/秒') : text('PhysX · 30 fps recording', 'PhysX · 30 帧/秒录制')}
+                Isaac Sim 6.0 · {['Press','Lift','Quilt_lift'].includes(clip) ? 'FEM · 24 fps' : 'PhysX · 30 fps recording'}
               </small>
             </>
           )
