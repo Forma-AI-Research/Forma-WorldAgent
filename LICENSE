@@ -1,0 +1,11 @@
+Forma-WorldAgent
+SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+
+The original Forma-WorldAgent source code is licensed under the PolyForm
+Noncommercial License 1.0.0. The full terms apply and are available at
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+This license covers the original source code only. It does not grant
+rights to datasets, input images, generated scenes, renders, videos,
+evaluation data, or third-party materials. See the third-party notices at
+https://forma-ai-research.github.io/Forma-WorldAgent/THIRD_PARTY_NOTICES.txt

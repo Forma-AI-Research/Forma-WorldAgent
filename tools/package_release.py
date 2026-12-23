@@ -8,6 +8,11 @@ import tarfile
 from check_release import ROOT, sources
 
 README_ASSETS = {
+    "assets/header.svg",
+    "assets/header-mobile.svg",
+    "assets/performance.svg",
+    "assets/performance-mobile.svg",
+    "assets/inference-monitor.gif",
     "assets/forma-worldagent-preview.png",
     "assets/forma-worldagent.png",
     "assets/project-page.svg",
@@ -23,7 +28,7 @@ def package(output):
             continue
         path = Path(name)
         if (path.parts[0] not in {"src", "tools", "tests", "docs", "workers", "isaac_sim"}
-                and name not in {"README.md", "VERSION", "manifest.json", "policy.json",
+                and name not in {"README.md", "LICENSE", "VERSION", "manifest.json", "policy.json",
                                  "pytest.ini", "requirements.txt", ".gitignore"}):
             raise ValueError("Unexpected release path: " + name)
         if path.suffix not in {".py", ".md", ".cpp", ".sh", ".ps1", ".html"} and len(path.parts)>1:

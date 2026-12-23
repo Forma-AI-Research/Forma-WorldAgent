@@ -97,6 +97,7 @@ def launch(photo,fresh=False,compact=False,skip_action_freeze=False,brief='',res
         p=subprocess.Popen(args,env=env,cwd=d,stdin=subprocess.DEVNULL,stdout=stream,stderr=subprocess.STDOUT,start_new_session=True)
     (d/'process.json').write_text(json.dumps(dict(pid=p.pid),indent=2))
     print(json.dumps(dict(job=name,path=str(d),pid=p.pid),indent=2))
+    return name
 if __name__=='__main__':
     import argparse
     p=argparse.ArgumentParser(description='Start a detached autonomous job from one photograph')
@@ -107,5 +108,13 @@ if __name__=='__main__':
     p.add_argument('--brief',default='',help='visible priorities and any declared assumptions')
     p.add_argument('--resume-exact',help='reuse only verified responses matching a failed job and identical request digest')
     p.add_argument('--ensure-dispatcher',action='store_true',help=argparse.SUPPRESS)
+    p.add_argument('--live',action='store_true',help='watch this job in a local browser')
     args=p.parse_args()
-    launch(args.photo,args.fresh,args.compact,args.skip_action_freeze,args.brief,args.resume_exact,ensure_dispatcher=args.ensure_dispatcher)
+    job=launch(args.photo,args.fresh,args.compact,args.skip_action_freeze,args.brief,args.resume_exact,ensure_dispatcher=args.ensure_dispatcher)
+    if args.live:
+        from live import serve
+        try:
+            serve(job=job)
+        except OSError as exc:
+            print(f'Monitor unavailable ({exc}). The job was submitted. '
+                  'Run python tools/live.py --port 8766 to reconnect.', file=sys.stderr)
