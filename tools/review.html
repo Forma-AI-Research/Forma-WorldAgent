@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Forma · Reconstruction review</title>
+<style>
+:root{--ink:#152d2a;--green:#066655;--paper:#f8f8f4;--line:#d4dcd6;--dim:#4b625c;--soft:#e8efea;--mono:'Cascadia Mono',Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{background:var(--paper);color:var(--ink);margin:auto;padding:0 clamp(18px,4vw,76px) 70px;max-width:1530px;font:15px/1.65 'Segoe UI','Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}
+header,nav,.row,.tools,.buttons,.filters,.mark{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header,.row{justify-content:space-between}
+header{padding:22px 0 18px;border-bottom:1px solid var(--line)}
+.mark{font:700 14px var(--mono);letter-spacing:.05em;gap:9px}
+.mark i{width:18px;height:18px;transform:rotate(-15deg);border:4px double var(--green);box-shadow:4px 4px 0 #95c5a5;margin-right:9px}
+nav{gap:24px}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:5px}
+nav a{text-decoration:none;color:var(--dim);font-size:14px}
+nav a:hover,a:hover{text-decoration:underline}
+h1{font-size:clamp(30px,3.5vw,57px);line-height:1.22;margin:17px 0}
+h2{font-size:clamp(21px,2.25vw,32px);line-height:1.25;margin:0}
+h3{font-size:18px;margin:0 0 10px}
+p{margin:10px 0;color:var(--dim)}
+small,.quiet,figcaption{font-size:13px;color:var(--dim)}
+.mono,code{font-family:var(--mono);overflow-wrap:anywhere}
+.figure{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);align-items:center;gap:clamp(24px,3.8vw,62px);margin:36px 0}
+figure{margin:0;min-width:0}
+#comparison{position:relative;isolation:isolate;--reveal:44%;background:#e5e6de;overflow:hidden;border-radius:9px}
+#comparison img{display:block;width:100%;height:auto}
+#comparison #photo{position:absolute;inset:0;height:100%;clip-path:inset(0 calc(100% - var(--reveal)) 0 0)}
+#divider{position:absolute;top:0;bottom:0;left:var(--reveal);width:2px;background:#fff;box-shadow:0 0 6px #20302a40}
+#divider:before{content:'↔';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;width:38px;text-align:center;font:bold 21px/38px var(--mono);color:var(--ink);background:white;box-shadow:0 3px 9px #20302a33}
+#drag{position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0}
+#comparison:focus-within{outline:3px solid #d66b28}
+.tag{position:absolute;left:12px;top:12px;font-weight:600;font-size:13px;color:white;background:#13221fdd;padding:5px 12px;border-radius:16px}
+#after{right:12px;left:auto}
+figcaption{padding-top:9px}
+button,select,input{font:inherit;color:inherit;border:1px solid #b6c6bd;background:white;padding:7px 12px;border-radius:6px}
+button,select{cursor:pointer}
+button:hover,button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+.buttons{gap:6px}
+.buttons button{padding:4px 10px;font-size:13px}
+.status{font:600 13px var(--mono);letter-spacing:.04em;color:#036353}
+.status:before{content:'';width:9px;height:9px;background:#098764;display:inline-block;border-radius:50%;margin-right:8px}
+#meta{font:14px/1.5 var(--mono);color:var(--dim);overflow-wrap:anywhere}
+#stats{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:23px 0}
+#stats div{border-top:1px solid #b6c6bd;padding-top:11px}
+strong{font-size:clamp(21px,2.2vw,34px);letter-spacing:-.02em;display:block;line-height:1.3}
+.tools{gap:10px 20px;margin-top:18px}
+.tools a{font-weight:600}
+section{border-top:1px solid #b6c6bd;padding-top:30px;margin-top:42px}
+.kicker{font:600 13px var(--mono);letter-spacing:.11em;color:var(--green);margin-bottom:12px}
+#rail{display:grid;grid-template-columns:repeat(auto-fit,minmax(53px,1fr));gap:6px;margin:22px 0 14px}
+#rail button{padding:9px 0;border:0;background:#e6ebe5;color:var(--ink);font:600 14px var(--mono);box-shadow:inset 0 -4px var(--tone)}
+#rail button[aria-pressed=true],#rail button:hover{background:var(--ink);color:white}
+#rail small{display:block;font:12px/1.8 'Microsoft YaHei',sans-serif;color:inherit}
+#stage{background:#fff;border:1px solid var(--line);padding:22px 24px;border-radius:8px;overflow-wrap:anywhere}
+#stage p{margin:6px 0}
+#stage h3{margin:0}
+#filter{flex:1;min-width:170px}
+.filters{margin:19px 0 12px;gap:8px}
+.wrap{overflow:auto;border-bottom:1px solid var(--line);max-height:540px;scrollbar-gutter:stable}
+table{width:100%;text-align:left;border-collapse:separate;border-spacing:0;background:#fff;font-size:14px}
+th,td{padding:10px 13px;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;background:var(--soft);white-space:nowrap;z-index:1}
+td{vertical-align:top}
+#records{min-width:860px}
+#records td:nth-child(4){width:31%}
+#records td:nth-child(n+5){white-space:nowrap}
+#records td:nth-child(5){text-align:right}
+#records td:nth-child(6){font:13px/1.7 var(--mono)}
+summary{cursor:pointer;font:14px/1.65 var(--mono)}
+details p{white-space:pre-wrap;font:12px/1.6 var(--mono);max-width:355px;overflow-wrap:anywhere}
+.warn{color:#944409;font-weight:600}
+#checks{min-width:620px}
+#checks td:first-child{font-weight:600;white-space:nowrap}
+#checks td:nth-child(3){color:var(--green);font-weight:600}
+#evidence{background:#163831;color:#eef4ec;padding:26px;border:0;border-radius:9px}
+#evidence .kicker,#evidence a{color:#bfead4}
+#evidence p{color:#d8e3db}
+#evidence code{display:block;font:13px/1.75 var(--mono);overflow-wrap:anywhere;color:#c5ded0}
+#evidence .tools{border-top:1px solid #527069;padding-top:16px}
+[hidden]{display:none!important}
+@media(max-width:920px){.figure{grid-template-columns:1fr;margin-top:20px}nav{gap:13px}.figure h1{font-size:34px}#rail{grid-template-columns:repeat(10,1fr)}}
+@media(max-width:620px){#rail{grid-template-columns:repeat(5,1fr)}header{padding:15px 0}nav a{font-size:13px}#stage,#evidence{padding:16px}.buttons button{padding:5px 8px}.filters select{max-width:49%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="mark"><i></i>FORMA / WORLD AGENT</div><nav><a href="#trace">Repairs</a><a href="#log">Calls</a><a href="#rules">Checks</a><a href="#evidence">Evidence</a></nav></header>
+<main>
+<noscript>Enable JavaScript to view this report or open REPORT.md and the measurements in the delivery folder.</noscript>
+<div class="figure">
+<figure>
+<div id="comparison">
+<img id="model" alt="Render from the input viewpoint"><img id="photo" alt="Input photo">
+<span id="before" class="tag">Photo</span><span class="tag" id="after">Blender</span>
+<div id="divider"></div><input type="range" id="drag" value="44" min="0" max="100" aria-label="Input photo percentage">
+</div>
+<figcaption class="row"><span>Drag the divider or use the arrow keys.</span><div class="buttons"><button id="raw">Photo</button><button id="half">Compare</button><button id="blender">Blender</button><button id="isaac">Isaac RTX</button></div></figcaption>
+</figure>
+<div>
+<div class="status" id="status"></div>
+<h1 id="title"></h1>
+<div id="meta"></div>
+<div id="stats"></div>
+<p id="verdict"></p>
+<div class="tools" id="quick"></div>
+</div>
+</div>
+<section id="trace">
+<div class="kicker">01 / ITERATIONS</div>
+<h2>From assembly to release</h2>
+<p id="rounds"></p>
+<div id="rail" role="group" aria-label="Select revision"></div>
+<div id="stage" aria-live="polite"></div>
+</section>
+<section id="log">
+<div class="kicker">02 / EXECUTION</div>
+<div class="row"><h2>Model and tool calls</h2><span id="hits" class="mono quiet" aria-live="polite"></span></div>
+<p id="usage"></p>
+<div class="filters">
+<select id="version" aria-label="Candidate"><option value="">All revisions</option></select>
+<select id="kind" aria-label="Call type"><option value="">All types</option></select>
+<select id="condition" aria-label="Call result"><option value="">All results</option><option value="err">Incomplete or nonzero exit</option></select>
+<input type="search" id="filter" aria-label="Search calls" placeholder="Module, stage or response ID">
+<button id="reset">Reset</button>
+</div>
+<div class="wrap" id="tablewrap">
+<table id="records"><thead><tr><th>Event</th><th>Revision</th><th>Type</th><th>Call · expand for details</th><th>s</th><th>Status</th><th>Input and output</th></tr></thead><tbody id="entries"></tbody></table>
+<p hidden id="empty">No matches. Clear the filters to see all calls.</p>
+</div>
+<p class="quiet">Exit codes describe tools and simulation workers. A successful process can still produce a scene that fails physics checks. See each revision for repair decisions.</p>
+</section>
+<section id="rules">
+<div class="kicker">03 / ACCEPTANCE</div>
+<h2>Checks and measurements</h2>
+<p id="snapshot"></p>
+<div class="wrap"><table id="checks"><thead><tr><th>Check</th><th>Criteria</th><th>Final result</th></tr></thead><tbody id="checkrows"></tbody></table></div>
+<p class="quiet">The model scores visual quality. Dimensions, hidden structures and physical parameters are estimated from one photo. Physics tests cover the specified travel, poses and forces.</p>
+</section>
+<section id="evidence">
+<div class="kicker">04 / PROVENANCE</div>
+<h2 id="proof"></h2>
+<p id="chain"></p>
+<code id="hash"></code><code id="code"></code><code id="tail"></code>
+<div class="tools" id="docs"></div>
+</section>
+</main>
+<script type="application/json" id="data"><!--DATA--></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), d=JSON.parse($('data').textContent);
+const paths=d.paths, calls=d.calls, st=d.stages, api=d.api, p=d.protocol, c=d.checks, v=d.visual;
+const node=(tag,parent,text)=>{const a=document.createElement(tag); if(text!==undefined)a.textContent=text; parent.append(a);return a};
+const write=(id,value)=>$(id).textContent=value;
+const fmt=n=>n.toLocaleString('en-US');
+const time=n=>{const m=Math.floor(n/60);return [Math.floor(m/60),m%60,Math.floor(n%60)].map(x=>String(x).padStart(2,'0')).join(':')};
+const link=(id,n,label)=>{if(n in paths)node('a',$(id),label).href=paths[n]};
+const bad=row=>!['0','completed','reused'].includes(row[5]);
+const totals=kind=>calls.filter(row=>row[2]===kind).length;
+const slug=d.input.name.replace(/\.[^.]+$/,'').split(/[_ -]+/).map(s=>s[0]?.toUpperCase()+s.slice(1)).join('');
+const jobName=slug+' reconstruction';
+document.title=jobName+' · Forma';
+write('title',jobName);
+write('status','PASS   /   '+d.revision+'   ·   '+(d.mode==='fresh'?'Fresh reconstruction':'Standard run'));
+write('meta',api.model+'  ·  '+d.input.size.join(' × ')+'  ·  '+time(d.seconds));
+write('verdict','Model review '+v.summary);
+for(const [n,t] of [[d.modules.length,'Modules'],[st.length-1,'Candidates'],[fmt(d.counts.parts),'Parts'],[d.counts.dynamic,'Dynamic bodies']]){
+  const cell=node('div',$('stats')); node('strong',cell,n); node('small',cell,t)
+}
+for(const pair of [['scene.blend','Blender file'],['scene.usd','Interactive USD'],['motion.mp4','Motion video'],['index.html','Preview'],['scene_runtime.zip','Scene package']])link('quick',...pair);
+$('photo').src=paths['input.jpg'];
+function reveal(){
+  const x=+$('drag').value;
+  $('comparison').style.setProperty('--reveal',x+'%');
+  $('before').hidden=x<18; $('after').hidden=x>77; $('divider').hidden=x===0||x===100;
+  for(const id of ['raw','half','blender','isaac']){
+    const active=x===100?'raw':x>0?'half':$('after').textContent==='Blender'?'blender':'isaac';
+    $(id).setAttribute('aria-pressed',String(id===active))
+  }
+}
+function compare(x,rtx){
+  $('model').src=paths[rtx?'rtx_Reference.png':'reference.png'];
+  write('after',rtx?'Isaac RTX':'Blender'); $('drag').value=x; reveal()
+}
+$('drag').oninput=reveal;
+$('raw').onclick=()=>compare(100,false);
+$('half').onclick=()=>compare(50,$('after').textContent==='Isaac RTX');
+$('blender').onclick=()=>compare(0,false);
+$('isaac').onclick=()=>compare(0,true);
+compare(44,false);
+const labels={geometry:['Geometry','#d0a059','Collision repair'],physics:['Physics','#c1785c','Physics repair'],visual:['Visual','#688da8','Visual repair'],pilot:['Pilot','#73a58a','Preflight passed'],release:['Release','#087b61','Checks passed'],prep:['Setup','#81958d','Image analysis, planning and module checks'],other:['Review','#81958d','Candidate review']};
+function kindOf(s){return s.decisions.at(-1)||(s.rev==='Setup'?'prep':s.rev===d.revision?'release':'other')}
+const episodes=['geometry','physics','visual'].map(k=>labels[k][0]+' × '+st.filter(s=>kindOf(s)===k).length);
+write('rounds','Select a revision to see issues, repairs and calls. '+episodes.join(', ')+'. Local repairs before assembly: '+d.local+'.');
+const modes={full:'Final simulation',pilot:'Physics pilot',portable:'Portability check'};
+const names={OBB:'Overlapping colliders',MESH:'Intersecting meshes',REST:'Settling drift',DRAG:'Insufficient drag',FORCE_TRAVEL:'Insufficient travel under force',RESPONSE:'Insufficient joint response'};
+function describe(x){return x.replace(/\b[A-Z_]{3,}\b/g,t=>Object.hasOwn(names,t)?names[t]+' ('+t+')':t)}
+function selectStage(s){
+  for(const el of $('rail').children)el.setAttribute('aria-pressed',String(el.dataset.rev===s.rev));
+  const target=$('stage');target.replaceChildren();
+  const heading=node('div',target);heading.className='row';
+  node('h3',heading,s.rev+' '+labels[kindOf(s)][2]);
+  node('small',heading,time(s.begin)+' – '+time(s.end)+' · Event '+s.first+'–'+s.last).className='mono';
+  if(s.rev==='Setup')node('p',target,'Groups '+d.modules.join(' / '));
+  if(s.issues.length)node('p',target,'Issues '+s.issues.map(describe).join(' · '));
+  for(const [mode,ok,mm,deg,n] of s.physics){
+    node('p',target,(modes[mode]||mode)+' '+(ok?'Passed':'Failed')+' · '+(mm==null?'':mm.toFixed(4)+' mm / '+deg.toFixed(4)+'° · ')+n+' issues')
+  }
+  for(const [score,ok,n] of s.reviews)node('p',target,'Visual review '+score+' / 100 · '+(ok?'Passed':'Failed')+' · '+n+' critical issues');
+  if(s.changes.length)node('p',target,'Repairs '+s.changes.map(describe).join(' / '));
+  const row=node('div',target);row.className='row';
+  const subset=calls.filter(a=>a[1]===s.rev);
+  node('small',row,['API','Tool','Simulation','Reused'].map(k=>[k,subset.filter(x=>x[2]===k).length]).filter(a=>a[1]>0).map(x=>x.join(' × ')).join(' · ')||'No external calls');
+  const open=node('button',row,'View calls ↓');
+  open.onclick=()=>{reset(s.rev);$('log').scrollIntoView()}
+}
+for(const s of st){
+  const [tag,tone,full]=labels[kindOf(s)], el=node('button',$('rail'),s.rev);
+  if(s.rev!=='Setup')node('small',el,tag);
+  else node('small',el,'Photo');
+  el.dataset.rev=s.rev; el.setAttribute('aria-label',s.rev+' '+full);el.style.setProperty('--tone',tone);el.onclick=()=>selectStage(s);
+  node('option',$('version'),s.rev).value=s.rev
+}
+selectStage(st.at(-1));
+const incomplete=calls.filter(x=>x[2]==='API'&&bad(x)).length, failed=calls.filter(x=>x[2]==='Tool'&&bad(x)).length;
+write('usage',totals('API')+' new responses ('+incomplete+' incomplete), '+d.retries+' connection retries and '+(api.reused_exact||0)+' reused responses. '+totals('Tool')+' tool calls ('+failed+' nonzero exits) and '+totals('Simulation')+' simulation requests. Model tokens: '+fmt(api.input_tokens)+' input, '+fmt(api.output_tokens)+' output.');
+for(const k of new Set(calls.map(x=>x[2])))node('option',$('kind'),k+' · '+totals(k)).value=k;
+const rows=calls.map(a=>{
+  const [seq,ver,kind,label,elapsed,status,desc,detail,sha]=a;
+  const row=node('tr',$('entries'));
+  for(const field of [seq,ver,kind])node('td',row,field);
+  const details=node('details',node('td',row));node('summary',details,label);
+  node('p',details,detail+'\nSHA-256  '+sha);
+  node('td',row,elapsed.toFixed(1));const result=node('td',row,status);if(bad(a))result.className='warn';
+  node('td',row,desc);return [row,a,a.join(' ').toLowerCase()]
+});
+function filter(){
+  let n=0;
+  const v=$('version').value,k=$('kind').value,query=$('filter').value.trim().toLowerCase();
+  for(const [row,a,body] of rows){
+    const visible=(!v||v===a[1])&&(!k||k===a[2])&&(!$('condition').value||bad(a))&&body.includes(query);
+    row.hidden=!visible;if(visible)n++
+  }
+  write('hits',n+' / '+rows.length+' calls');$('empty').hidden=n>0;$('tablewrap').scrollTop=0
+}
+function reset(ver=''){$('version').value=ver;for(const id of ['kind','condition','filter'])$(id).value='';filter()}
+$('reset').onclick=()=>reset();
+for(const id of ['version','kind','condition','filter'])$(id).oninput=filter;
+filter();
+const u=d.usd, g=c.gravity, b=p.gravity, a=p.visual, native=c.native;
+write('snapshot',fmt(u.triangles)+' triangles, '+d.counts.materials+' materials, '+u.textures+' textures, '+d.counts.hinges+' hinges, '+d.counts.slides+' sliders. Simulation device: '+d.device+'.');
+function check(...cells){const row=node('tr',$('checkrows'));cells.forEach(x=>node('td',row,x))}
+check('Visual review','Mean ≥ '+a.average_gte+', minimum ≥ '+a.min_gte+', layout and structure ≥ '+a.layout_structure_gte+', no critical issues',v.mean+' / 100, minimum '+Math.min(...Object.values(v.scores)));
+check('Motion sweep','Scan '+p.geometry.stroke_samples+' positions per mechanism, no mesh intersections, collider tolerance '+(1000*p.geometry.tolerance_m)+' mm',d.scan_count+' mechanisms, '+fmt(d.positions)+' positions');
+check('OpenUSD','Matching version and materials, no validation issues',u.validation_rules+' rules, '+u.messages.length+' issues');
+check('Position drift',b.hz+' Hz, '+b.steps+' steps, peak < '+b.origin_peak_mm_lt+' mm',g.peak_mm.toFixed(4)+' mm');
+check('Rotation drift','Peak angle < '+b.peak_rotation_deg_lt+'°',g.peak_deg.toFixed(4)+'°');
+check('Drag','Pick and drag all dynamic bodies. Free motion > '+p.drag.free_gt_mm+' mm, rotation > '+p.drag.angle_gt_deg+'°','Hits '+native.picked+', drags '+native.dragged+' / '+native.expected+', including '+native.boosted+' with extra force');
+check('Joint travel','Both endpoints reached, rotation error < '+p.travel.hinge_error_deg_lt+'°, slide error < '+p.travel.slide_error_mm_lt+' mm',c.stroke.passed+' / '+c.stroke.tested);
+check('Passive response','Rotation > '+p.response.hinge_gt_deg+'°, sliders checked against travel limits',c.response.passed+' / '+c.response.tested);
+check('Play and stop',p.timeline.cycles+' cycles, each with at least '+p.timeline.min_steps+' steps, displacement < '+p.timeline.peak_shift_mm_lt+' mm',c.timeline.map(t=>t.steps+' steps').join(' / '));
+check('Portability','Reopen a fresh extraction and test selected objects',p.portable.subset.length+' objects passed');
+check('Motion video','Verify the frame count and duration of the simulation recording',d.film.cuts.length+' clips · '+d.film.frames+' frames · '+d.film.seconds+' s');
+write('proof',paths['replay.json']?'Independent rebuild and simulation passed':'Delivery files and event chain verified');
+write('chain',d.job+'. Verified '+d.events+' / '+d.total+' events. The archive contains '+d.archive_events+' pre-release entries. '+(paths['replay.json']?'The replay ran the accepted programs in a new directory without model requests. Scene data, mesh arrays and texture hashes matched. The USD files were byte-identical and the simulation passed again.':''));
+write('hash','USD       '+u.usd_sha256);write('code','WORKFLOW  '+d.workflow);write('tail','JOB END   '+d.final_hash);
+for(const pair of [['REPORT.md','Report'],['report.json','Measurements'],['events.jsonl','All events'],['replay.json','Replay record'],['evidence.zip','Evidence']])link('docs',...pair);
+</script>
+</body>
+</html>

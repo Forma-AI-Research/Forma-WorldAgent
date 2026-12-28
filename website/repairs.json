@@ -1,0 +1,26 @@
+[
+  {
+    "scene": 16,
+    "before": "r003",
+    "after": "r004",
+    "module": "entryDoor",
+    "level": 1,
+    "better": true
+  },
+  {
+    "scene": 20,
+    "before": "r003",
+    "after": "r004",
+    "module": "floorLamp",
+    "level": 2,
+    "better": true
+  },
+  {
+    "scene": 8,
+    "before": "r001",
+    "after": "r002",
+    "module": "dryer",
+    "level": 3,
+    "better": true
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "bodies": 93,
+  "joints": 70,
+  "colliders": 563,
+  "chapters": [
+    [
+      0.0,
+      "Reference"
+    ],
+    [
+      3.1,
+      "Galley"
+    ],
+    [
+      7.4,
+      "Turntable"
+    ],
+    [
+      10.6,
+      "Workbench"
+    ],
+    [
+      15.4,
+      "Refrigerator"
+    ],
+    [
+      22.3,
+      "Bedding"
+    ],
+    [
+      25.5,
+      "Robot"
+    ]
+  ],
+  "zipMiB": 85,
+  "usdSha256": "27aa7d1da9385c572b8b991fa44acbb36b9904ea1e2e94bc1867843d7b91fe4b"
+}

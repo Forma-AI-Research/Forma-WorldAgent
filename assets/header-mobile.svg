@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="144" viewBox="0 0 360 144" role="img" aria-labelledby="title desc" text-anchor="middle">
+  <title id="title">Forma-WorldAgent</title>
+  <desc id="desc">Efficient Agentic World Generation via Physical Constraints and Scene Dependencies</desc>
+  <defs>
+    <linearGradient id="report-blue">
+      <stop stop-color="#0097d4"/>
+      <stop offset="1" stop-color="#053873"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .name { font-family: 'TeX Gyre Termes', 'Times New Roman', Times, serif; font-weight: 700; }
+    .subtitle { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 500; fill: #344961; }
+    @media (prefers-color-scheme: dark) {
+      stop:first-child { stop-color: #76d8ff; }
+      stop:last-child { stop-color: #679cef; }
+      .subtitle { fill: #c5d5e5; }
+    }
+  </style>
+  <text class="name" x="50%" y="38" font-size="38" fill="url(#report-blue)" textLength="326" lengthAdjust="spacingAndGlyphs">Forma-WorldAgent</text>
+  <g class="subtitle" font-size="18">
+    <text x="50%" y="76">Efficient Agentic World Generation</text>
+    <text x="50%" y="102">via Physical Constraints</text>
+    <text x="50%" y="128">and Scene Dependencies</text>
+  </g>
+</svg>

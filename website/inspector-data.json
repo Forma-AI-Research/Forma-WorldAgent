@@ -1,0 +1,2855 @@
+{
+  "E2": {
+    "groups": {
+      "shell": [
+        "Architecture",
+        "Linear_pendant"
+      ],
+      "nest": [
+        "Low_nest",
+        "High_nest"
+      ],
+      "sofa": [
+        "Sofa"
+      ],
+      "table": [
+        "Tea_table"
+      ],
+      "side": [
+        "Round_end"
+      ],
+      "terrace": [
+        "Terrace_sash_1",
+        "Terrace_sash_0",
+        "Terrace_sash_2",
+        "Terrace_sash_3"
+      ],
+      "cushions": [
+        "Cushion2",
+        "Cushion1",
+        "Cushion3",
+        "Cushion4"
+      ],
+      "throw": [
+        "Knit_throw"
+      ],
+      "left": [
+        "Tea_drawer_L"
+      ],
+      "right": [
+        "Tea_drawer_R"
+      ],
+      "books": [
+        "Journal_two",
+        "Journal"
+      ]
+    },
+    "edges": [
+      [
+        "shell",
+        "nest",
+        "support"
+      ],
+      [
+        "shell",
+        "sofa",
+        "support"
+      ],
+      [
+        "shell",
+        "table",
+        "support"
+      ],
+      [
+        "shell",
+        "side",
+        "support"
+      ],
+      [
+        "shell",
+        "terrace",
+        "joint"
+      ],
+      [
+        "sofa",
+        "cushions",
+        "support"
+      ],
+      [
+        "sofa",
+        "throw",
+        "support"
+      ],
+      [
+        "table",
+        "left",
+        "joint"
+      ],
+      [
+        "table",
+        "right",
+        "joint"
+      ],
+      [
+        "side",
+        "books",
+        "support"
+      ]
+    ],
+    "bodies": {
+      "Architecture": {
+        "label": "Building",
+        "mass": null,
+        "materials": [
+          "Plaster",
+          "Paint",
+          "Walnut",
+          "Stone",
+          "Ceramic"
+        ],
+        "colliders": 15,
+        "static": 0.68,
+        "dynamic": 0.5848,
+        "bounce": 0.018
+      },
+      "Terrace_sash_0": {
+        "label": "Terrace sash 0",
+        "mass": 10,
+        "materials": [
+          "Walnut",
+          "Metal",
+          "Glass"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          58,
+          647,
+          2096
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.58725,
+          "effort": 160.0,
+          "damping": 35.0
+        }
+      },
+      "Terrace_sash_1": {
+        "label": "Terrace sash 1",
+        "mass": 10,
+        "materials": [
+          "Walnut",
+          "Metal",
+          "Glass"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          58,
+          647,
+          2096
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.58725,
+          "effort": 160.0,
+          "damping": 35.0
+        }
+      },
+      "Terrace_sash_2": {
+        "label": "Terrace sash 2",
+        "mass": 10,
+        "materials": [
+          "Walnut",
+          "Metal",
+          "Glass"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          58,
+          647,
+          2096
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.58725,
+          "effort": 160.0,
+          "damping": 35.0
+        }
+      },
+      "Terrace_sash_3": {
+        "label": "Terrace sash 3",
+        "mass": 10,
+        "materials": [
+          "Walnut",
+          "Metal",
+          "Glass"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          58,
+          647,
+          2096
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.58725,
+          "effort": 160.0,
+          "damping": 35.0
+        }
+      },
+      "Sofa": {
+        "label": "Sofa",
+        "mass": 48,
+        "materials": [
+          "Fabric",
+          "Metal"
+        ],
+        "colliders": 15,
+        "center": [
+          0,
+          47,
+          351
+        ],
+        "size": [
+          1886,
+          788,
+          695
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Cushion1": {
+        "label": "Cushion1",
+        "mass": 0.93,
+        "materials": [
+          "Fabric"
+        ],
+        "colliders": 3,
+        "center": [
+          0,
+          0,
+          -3
+        ],
+        "size": [
+          374,
+          250,
+          347
+        ],
+        "static": 0.94,
+        "dynamic": 0.8084,
+        "bounce": 0.018
+      },
+      "Cushion2": {
+        "label": "Cushion2",
+        "mass": 0.93,
+        "materials": [
+          "Fabric"
+        ],
+        "colliders": 3,
+        "center": [
+          0,
+          0,
+          -3
+        ],
+        "size": [
+          369,
+          249,
+          367
+        ],
+        "static": 0.94,
+        "dynamic": 0.8084,
+        "bounce": 0.018
+      },
+      "Cushion3": {
+        "label": "Cushion3",
+        "mass": 0.93,
+        "materials": [
+          "Fabric"
+        ],
+        "colliders": 3,
+        "center": [
+          0,
+          0,
+          -3
+        ],
+        "size": [
+          374,
+          241,
+          364
+        ],
+        "static": 0.94,
+        "dynamic": 0.8084,
+        "bounce": 0.018
+      },
+      "Cushion4": {
+        "label": "Cushion4",
+        "mass": 0.93,
+        "materials": [
+          "Fabric"
+        ],
+        "colliders": 3,
+        "center": [
+          0,
+          0,
+          -3
+        ],
+        "size": [
+          406,
+          233,
+          360
+        ],
+        "static": 0.94,
+        "dynamic": 0.8084,
+        "bounce": 0.018
+      },
+      "Knit_throw": {
+        "label": "Knit throw",
+        "mass": 1.17,
+        "materials": [
+          "Knit"
+        ],
+        "colliders": 2,
+        "center": [
+          0,
+          -97,
+          -76
+        ],
+        "size": [
+          386,
+          415,
+          455
+        ],
+        "static": 0.95,
+        "dynamic": 0.817,
+        "bounce": 0.018
+      },
+      "High_nest": {
+        "label": "High nest",
+        "mass": 3.87,
+        "materials": [
+          "Brass",
+          "Stone"
+        ],
+        "colliders": 8,
+        "center": [
+          31,
+          0,
+          559
+        ],
+        "size": [
+          440,
+          505,
+          598
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Low_nest": {
+        "label": "Low nest",
+        "mass": 3.87,
+        "materials": [
+          "Brass",
+          "Stone"
+        ],
+        "colliders": 13,
+        "center": [
+          0,
+          0,
+          483
+        ],
+        "size": [
+          355,
+          328,
+          546
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Round_end": {
+        "label": "Round end",
+        "mass": 3.87,
+        "materials": [
+          "Brass",
+          "Stone"
+        ],
+        "colliders": 9,
+        "center": [
+          34,
+          -9,
+          466
+        ],
+        "size": [
+          545,
+          562,
+          570
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Journal": {
+        "label": "Journal",
+        "mass": 0.54,
+        "materials": [
+          "Paper"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          16
+        ],
+        "size": [
+          270,
+          218,
+          33
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Journal_two": {
+        "label": "Journal two",
+        "mass": 0.54,
+        "materials": [
+          "Paper"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          23
+        ],
+        "size": [
+          251,
+          209,
+          45
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Tea_table": {
+        "label": "Tea table",
+        "mass": 28,
+        "materials": [
+          "Oak",
+          "Rubber"
+        ],
+        "colliders": 14,
+        "center": [
+          0,
+          35,
+          299
+        ],
+        "size": [
+          1147,
+          568,
+          414
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Tea_drawer_L": {
+        "label": "Tea drawer L",
+        "mass": 2.93,
+        "materials": [
+          "Oak",
+          "Walnut"
+        ],
+        "colliders": 5,
+        "center": [
+          0,
+          238,
+          -36
+        ],
+        "size": [
+          535,
+          529,
+          174
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.378,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Tea_drawer_R": {
+        "label": "Tea drawer R",
+        "mass": 2.93,
+        "materials": [
+          "Oak",
+          "Walnut"
+        ],
+        "colliders": 5,
+        "center": [
+          0,
+          238,
+          -36
+        ],
+        "size": [
+          535,
+          529,
+          174
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.378,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Linear_pendant": {
+        "label": "Linear pendant",
+        "mass": null,
+        "materials": [
+          "Brass"
+        ],
+        "colliders": 15,
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      }
+    }
+  },
+  "M2": {
+    "groups": {
+      "shell": [
+        "Architecture",
+        "Ceiling_switch"
+      ],
+      "cabinets": [
+        "Upper0_L",
+        "Upper0_R",
+        "Upper1_L",
+        "Upper1_R"
+      ],
+      "window": [
+        "Woods_sash_0"
+      ],
+      "washer": [
+        "Washer",
+        "Washer_tray",
+        "Washer_pedestal",
+        "Washer_cycle",
+        "Washer_start"
+      ],
+      "dryer": [
+        "Dryer",
+        "Dryer_tray",
+        "Dryer_pedestal",
+        "Dryer_cycle",
+        "Dryer_start"
+      ],
+      "sink": [
+        "Sink",
+        "Vanity_L",
+        "Vanity_R"
+      ],
+      "drawers": [
+        "Folding_drawer1_2",
+        "Folding_drawer1_1",
+        "Folding_drawer1_0",
+        "Folding_drawer0_2",
+        "Folding_drawer0_1",
+        "Folding_drawer0_0",
+        "Folding_drawer2_2",
+        "Folding_drawer2_1",
+        "Folding_drawer2_0"
+      ],
+      "steamer": [
+        "Hand_steamer"
+      ],
+      "washDoor": [
+        "Washer_portal",
+        "Washer_drum"
+      ],
+      "dryDoor": [
+        "Dryer_portal",
+        "Dryer_drum"
+      ],
+      "faucet": [
+        "Swivel_spout",
+        "Valve__1",
+        "Valve_1"
+      ],
+      "entry": [
+        "Laundry_door",
+        "Lever"
+      ]
+    },
+    "edges": [
+      [
+        "shell",
+        "cabinets",
+        "joint"
+      ],
+      [
+        "shell",
+        "window",
+        "joint"
+      ],
+      [
+        "shell",
+        "washer",
+        "support"
+      ],
+      [
+        "shell",
+        "dryer",
+        "support"
+      ],
+      [
+        "shell",
+        "sink",
+        "support"
+      ],
+      [
+        "shell",
+        "drawers",
+        "joint"
+      ],
+      [
+        "shell",
+        "steamer",
+        "support"
+      ],
+      [
+        "washer",
+        "washDoor",
+        "joint"
+      ],
+      [
+        "dryer",
+        "dryDoor",
+        "joint"
+      ],
+      [
+        "sink",
+        "faucet",
+        "joint"
+      ],
+      [
+        "shell",
+        "entry",
+        "joint"
+      ]
+    ],
+    "bodies": {
+      "Architecture": {
+        "label": "Building",
+        "mass": null,
+        "materials": [
+          "Plaster",
+          "Paint",
+          "Chrome",
+          "Metal",
+          "Marble",
+          "Oak",
+          "Clay"
+        ],
+        "colliders": 60,
+        "static": 0.68,
+        "dynamic": 0.5848,
+        "bounce": 0.018
+      },
+      "Woods_sash_0": {
+        "label": "Woods sash 0",
+        "mass": 7.0,
+        "materials": [
+          "Glass",
+          "Paint",
+          "Brass"
+        ],
+        "colliders": 1,
+        "center": [
+          230,
+          24,
+          0
+        ],
+        "size": [
+          465,
+          76,
+          554
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 82,
+          "effort": 80.0,
+          "damping": 0.06283
+        }
+      },
+      "Folding_drawer0_0": {
+        "label": "Folding drawer0 0",
+        "mass": 3.65,
+        "materials": [
+          "Metal",
+          "Paint"
+        ],
+        "colliders": 9,
+        "center": [
+          -199,
+          0,
+          -36
+        ],
+        "size": [
+          515,
+          614,
+          226
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.357,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Folding_drawer0_1": {
+        "label": "Folding drawer0 1",
+        "mass": 3.65,
+        "materials": [
+          "Metal",
+          "Paint"
+        ],
+        "colliders": 9,
+        "center": [
+          -199,
+          0,
+          -36
+        ],
+        "size": [
+          515,
+          614,
+          226
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.357,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Folding_drawer0_2": {
+        "label": "Folding drawer0 2",
+        "mass": 3.65,
+        "materials": [
+          "Metal",
+          "Paint"
+        ],
+        "colliders": 9,
+        "center": [
+          -199,
+          0,
+          -36
+        ],
+        "size": [
+          515,
+          614,
+          226
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.357,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Folding_drawer1_0": {
+        "label": "Folding drawer1 0",
+        "mass": 3.65,
+        "materials": [
+          "Metal",
+          "Paint"
+        ],
+        "colliders": 9,
+        "center": [
+          -199,
+          0,
+          -36
+        ],
+        "size": [
+          515,
+          614,
+          226
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.357,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Folding_drawer1_1": {
+        "label": "Folding drawer1 1",
+        "mass": 3.65,
+        "materials": [
+          "Metal",
+          "Paint"
+        ],
+        "colliders": 9,
+        "center": [
+          -199,
+          0,
+          -36
+        ],
+        "size": [
+          515,
+          614,
+          226
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.357,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Folding_drawer1_2": {
+        "label": "Folding drawer1 2",
+        "mass": 3.65,
+        "materials": [
+          "Metal",
+          "Paint"
+        ],
+        "colliders": 9,
+        "center": [
+          -199,
+          0,
+          -36
+        ],
+        "size": [
+          515,
+          614,
+          226
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.357,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Folding_drawer2_0": {
+        "label": "Folding drawer2 0",
+        "mass": 3.65,
+        "materials": [
+          "Metal",
+          "Paint"
+        ],
+        "colliders": 9,
+        "center": [
+          -199,
+          0,
+          -36
+        ],
+        "size": [
+          515,
+          614,
+          226
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.357,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Folding_drawer2_1": {
+        "label": "Folding drawer2 1",
+        "mass": 3.65,
+        "materials": [
+          "Metal",
+          "Paint"
+        ],
+        "colliders": 9,
+        "center": [
+          -199,
+          0,
+          -36
+        ],
+        "size": [
+          515,
+          614,
+          226
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.357,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Folding_drawer2_2": {
+        "label": "Folding drawer2 2",
+        "mass": 3.65,
+        "materials": [
+          "Metal",
+          "Paint"
+        ],
+        "colliders": 9,
+        "center": [
+          -199,
+          0,
+          -36
+        ],
+        "size": [
+          515,
+          614,
+          226
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.357,
+          "effort": 160.0,
+          "damping": 21.0
+        }
+      },
+      "Upper0_L": {
+        "label": "Upper0 L",
+        "mass": 5.27,
+        "materials": [
+          "Paint",
+          "Metal"
+        ],
+        "colliders": 3,
+        "center": [
+          -12,
+          214,
+          -1
+        ],
+        "size": [
+          79,
+          427,
+          754
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 89,
+          "effort": 80.0,
+          "damping": 0.0466
+        }
+      },
+      "Upper0_R": {
+        "label": "Upper0 R",
+        "mass": 5.27,
+        "materials": [
+          "Paint",
+          "Metal"
+        ],
+        "colliders": 3,
+        "center": [
+          -12,
+          -214,
+          -1
+        ],
+        "size": [
+          79,
+          427,
+          754
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "lo": 0,
+          "hi": 89,
+          "effort": 80.0,
+          "damping": 0.0466
+        }
+      },
+      "Upper1_L": {
+        "label": "Upper1 L",
+        "mass": 5.27,
+        "materials": [
+          "Paint",
+          "Metal"
+        ],
+        "colliders": 3,
+        "center": [
+          -12,
+          214,
+          -1
+        ],
+        "size": [
+          79,
+          427,
+          754
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 89,
+          "effort": 80.0,
+          "damping": 0.0466
+        }
+      },
+      "Upper1_R": {
+        "label": "Upper1 R",
+        "mass": 5.27,
+        "materials": [
+          "Paint",
+          "Metal"
+        ],
+        "colliders": 3,
+        "center": [
+          -12,
+          -214,
+          -1
+        ],
+        "size": [
+          79,
+          427,
+          754
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "lo": 0,
+          "hi": 89,
+          "effort": 80.0,
+          "damping": 0.0466
+        }
+      },
+      "Laundry_door": {
+        "label": "Laundry door",
+        "mass": 24.84,
+        "materials": [
+          "Paint",
+          "Metal"
+        ],
+        "colliders": 3,
+        "center": [
+          -25,
+          453,
+          1121
+        ],
+        "size": [
+          70,
+          906,
+          2242
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 90,
+          "effort": 80.0,
+          "damping": 0.11746
+        }
+      },
+      "Lever": {
+        "label": "Lever",
+        "mass": 0.43,
+        "materials": [
+          "Metal"
+        ],
+        "colliders": 4,
+        "center": [
+          0,
+          -40,
+          -3
+        ],
+        "size": [
+          170,
+          133,
+          31
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 38,
+          "effort": 8.0,
+          "damping": 0.00209
+        }
+      },
+      "Ceiling_switch": {
+        "label": "Ceiling switch",
+        "mass": 0.047,
+        "materials": [
+          "Mixed"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          8,
+          31,
+          41
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": -12,
+          "hi": 13,
+          "effort": 1.31,
+          "damping": 0.00012
+        }
+      },
+      "Washer": {
+        "label": "Washer",
+        "mass": 84,
+        "materials": [
+          "Enamel",
+          "Rubber",
+          "Chrome",
+          "Paint"
+        ],
+        "colliders": 85,
+        "center": [
+          10,
+          336,
+          595
+        ],
+        "size": [
+          646,
+          726,
+          1203
+        ],
+        "static": 0.876,
+        "dynamic": 0.7534,
+        "bounce": 0.018
+      },
+      "Washer_pedestal": {
+        "label": "Washer pedestal",
+        "mass": 5.21,
+        "materials": [
+          "Enamel",
+          "Paint"
+        ],
+        "colliders": 6,
+        "center": [
+          0,
+          207,
+          -50
+        ],
+        "size": [
+          641,
+          648,
+          318
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.454,
+          "effort": 160.0,
+          "damping": 19.0
+        }
+      },
+      "Washer_drum": {
+        "label": "Washer drum",
+        "mass": 6.14,
+        "materials": [
+          "Metal"
+        ],
+        "colliders": 52,
+        "center": [
+          0,
+          283,
+          0
+        ],
+        "size": [
+          484,
+          491,
+          484
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lo": -180,
+          "hi": 180,
+          "effort": 49.0,
+          "damping": 0.00463
+        }
+      },
+      "Washer_portal": {
+        "label": "Washer portal",
+        "mass": 4.81,
+        "materials": [
+          "Glass",
+          "Metal",
+          "Chrome",
+          "Enamel",
+          "Rubber"
+        ],
+        "colliders": 71,
+        "center": [
+          257,
+          -21,
+          0
+        ],
+        "size": [
+          503,
+          56,
+          498
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 98,
+          "effort": 80.0,
+          "damping": 0.03037
+        }
+      },
+      "Washer_tray": {
+        "label": "Washer tray",
+        "mass": 0.435,
+        "materials": [
+          "Paint",
+          "Enamel",
+          "Rubber"
+        ],
+        "colliders": 6,
+        "center": [
+          0,
+          155,
+          -17
+        ],
+        "size": [
+          194,
+          350,
+          76
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.231,
+          "effort": 160.0,
+          "damping": 3.71
+        }
+      },
+      "Washer_cycle": {
+        "label": "Washer cycle",
+        "mass": 0.09,
+        "materials": [
+          "Metal",
+          "Chrome",
+          "Rubber"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          78,
+          44,
+          78
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": -180,
+          "hi": 180,
+          "effort": 80.0,
+          "damping": 0.00056
+        }
+      },
+      "Washer_start": {
+        "label": "Washer start",
+        "mass": 0.024,
+        "materials": [
+          "Metal"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          24,
+          13,
+          24
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.005,
+          "effort": 160.0,
+          "damping": 3.0
+        }
+      },
+      "Dryer": {
+        "label": "Dryer",
+        "mass": 76,
+        "materials": [
+          "Enamel",
+          "Rubber",
+          "Chrome",
+          "Paint"
+        ],
+        "colliders": 85,
+        "center": [
+          10,
+          336,
+          595
+        ],
+        "size": [
+          646,
+          726,
+          1203
+        ],
+        "static": 0.876,
+        "dynamic": 0.7534,
+        "bounce": 0.018
+      },
+      "Dryer_pedestal": {
+        "label": "Dryer pedestal",
+        "mass": 5.21,
+        "materials": [
+          "Enamel",
+          "Paint"
+        ],
+        "colliders": 6,
+        "center": [
+          0,
+          207,
+          -50
+        ],
+        "size": [
+          641,
+          648,
+          318
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.454,
+          "effort": 160.0,
+          "damping": 19.0
+        }
+      },
+      "Dryer_drum": {
+        "label": "Dryer drum",
+        "mass": 6.14,
+        "materials": [
+          "Metal"
+        ],
+        "colliders": 52,
+        "center": [
+          0,
+          283,
+          0
+        ],
+        "size": [
+          484,
+          491,
+          484
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lo": -180,
+          "hi": 180,
+          "effort": 49.0,
+          "damping": 0.00463
+        }
+      },
+      "Dryer_portal": {
+        "label": "Dryer portal",
+        "mass": 4.81,
+        "materials": [
+          "Glass",
+          "Metal",
+          "Chrome",
+          "Enamel",
+          "Rubber"
+        ],
+        "colliders": 71,
+        "center": [
+          -257,
+          -21,
+          0
+        ],
+        "size": [
+          503,
+          56,
+          498
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "lo": 0,
+          "hi": 98,
+          "effort": 80.0,
+          "damping": 0.03037
+        }
+      },
+      "Dryer_tray": {
+        "label": "Dryer tray",
+        "mass": 0.435,
+        "materials": [
+          "Paint",
+          "Enamel",
+          "Rubber"
+        ],
+        "colliders": 6,
+        "center": [
+          0,
+          155,
+          -17
+        ],
+        "size": [
+          194,
+          350,
+          76
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.231,
+          "effort": 160.0,
+          "damping": 3.71
+        }
+      },
+      "Dryer_cycle": {
+        "label": "Dryer cycle",
+        "mass": 0.09,
+        "materials": [
+          "Metal",
+          "Chrome",
+          "Rubber"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          78,
+          44,
+          78
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": -180,
+          "hi": 180,
+          "effort": 80.0,
+          "damping": 0.00056
+        }
+      },
+      "Dryer_start": {
+        "label": "Dryer start",
+        "mass": 0.024,
+        "materials": [
+          "Metal"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          24,
+          13,
+          24
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.005,
+          "effort": 160.0,
+          "damping": 3.0
+        }
+      },
+      "Sink": {
+        "label": "Sink",
+        "mass": null,
+        "materials": [
+          "Marble",
+          "Paint",
+          "Metal",
+          "Walnut"
+        ],
+        "colliders": 17,
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Vanity_L": {
+        "label": "Vanity L",
+        "mass": 3.91,
+        "materials": [
+          "Paint",
+          "Metal"
+        ],
+        "colliders": 3,
+        "center": [
+          197,
+          12,
+          1
+        ],
+        "size": [
+          391,
+          79,
+          546
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 84,
+          "effort": 80.0,
+          "damping": 0.03665
+        }
+      },
+      "Vanity_R": {
+        "label": "Vanity R",
+        "mass": 3.91,
+        "materials": [
+          "Paint",
+          "Metal"
+        ],
+        "colliders": 3,
+        "center": [
+          -197,
+          12,
+          1
+        ],
+        "size": [
+          391,
+          79,
+          546
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "lo": 0,
+          "hi": 84,
+          "effort": 80.0,
+          "damping": 0.03665
+        }
+      },
+      "Valve__1": {
+        "label": "Valve -1",
+        "mass": 0.092,
+        "materials": [
+          "Chrome",
+          "Metal"
+        ],
+        "colliders": 2,
+        "center": [
+          -7,
+          0,
+          14
+        ],
+        "size": [
+          63,
+          32,
+          42
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 90,
+          "effort": 80.0,
+          "damping": 0.00098
+        }
+      },
+      "Valve_1": {
+        "label": "Valve 1",
+        "mass": 0.092,
+        "materials": [
+          "Chrome",
+          "Metal"
+        ],
+        "colliders": 2,
+        "center": [
+          7,
+          0,
+          14
+        ],
+        "size": [
+          63,
+          32,
+          42
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "lo": 0,
+          "hi": 90,
+          "effort": 80.0,
+          "damping": 0.00098
+        }
+      },
+      "Swivel_spout": {
+        "label": "Swivel spout",
+        "mass": 0.276,
+        "materials": [
+          "Chrome",
+          "Metal"
+        ],
+        "colliders": 2,
+        "center": [
+          0,
+          -72,
+          68
+        ],
+        "size": [
+          32,
+          159,
+          112
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "lo": -73,
+          "hi": 73,
+          "effort": 80.0,
+          "damping": 0.00382
+        }
+      },
+      "Hand_steamer": {
+        "label": "Hand steamer",
+        "mass": 1.51,
+        "materials": [
+          "Paint",
+          "Rubber"
+        ],
+        "colliders": 6,
+        "center": [
+          0,
+          0,
+          131
+        ],
+        "size": [
+          298,
+          247,
+          406
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      }
+    }
+  },
+  "C2": {
+    "groups": {
+      "shell": [
+        "Architecture",
+        "Small_print",
+        "Pendant0",
+        "Pendant1",
+        "Pendant2",
+        "Pendant3"
+      ],
+      "cube": [
+        "Storage_cube"
+      ],
+      "seating": [
+        "Willow_A",
+        "Willow_B",
+        "Saddle_chair",
+        "Leather_pouf"
+      ],
+      "hearth": [
+        "Fireplace"
+      ],
+      "tables": [
+        "Pebble_A",
+        "Pebble_B",
+        "Low_side_table"
+      ],
+      "bay": [
+        "Bay_window"
+      ],
+      "lid": [
+        "Cube_lid"
+      ],
+      "stove": [
+        "Stove",
+        "Oak_log0",
+        "Oak_log1",
+        "Oak_log2"
+      ],
+      "mantel": [
+        "Stained_glass",
+        "Mantel_candle"
+      ],
+      "curtains": [
+        "Drapery__1",
+        "Drapery_1"
+      ],
+      "transom": [
+        "Transom0_sash_0",
+        "Transom1_sash_0",
+        "Transom2_sash_0"
+      ],
+      "door": [
+        "Stove_door",
+        "Stove_latch"
+      ],
+      "pan": [
+        "Ash_pan"
+      ],
+      "palm": [
+        "Areca"
+      ]
+    },
+    "edges": [
+      [
+        "shell",
+        "cube",
+        "support"
+      ],
+      [
+        "shell",
+        "seating",
+        "support"
+      ],
+      [
+        "shell",
+        "hearth",
+        "wall"
+      ],
+      [
+        "shell",
+        "tables",
+        "support"
+      ],
+      [
+        "shell",
+        "bay",
+        "wall"
+      ],
+      [
+        "cube",
+        "lid",
+        "joint"
+      ],
+      [
+        "hearth",
+        "stove",
+        "support"
+      ],
+      [
+        "hearth",
+        "mantel",
+        "support"
+      ],
+      [
+        "bay",
+        "curtains",
+        "joint"
+      ],
+      [
+        "bay",
+        "transom",
+        "joint"
+      ],
+      [
+        "stove",
+        "door",
+        "joint"
+      ],
+      [
+        "stove",
+        "pan",
+        "joint"
+      ],
+      [
+        "shell",
+        "palm",
+        "support"
+      ]
+    ],
+    "bodies": {
+      "Architecture": {
+        "label": "Building",
+        "mass": null,
+        "materials": [
+          "Plaster",
+          "Paint",
+          "Textile",
+          "Wood"
+        ],
+        "colliders": 11,
+        "static": 0.68,
+        "dynamic": 0.5848,
+        "bounce": 0.018
+      },
+      "Willow_A": {
+        "label": "Willow A",
+        "mass": 18.28,
+        "materials": [
+          "Velvet",
+          "Walnut",
+          "Brass"
+        ],
+        "colliders": 31,
+        "center": [
+          -39,
+          54,
+          364
+        ],
+        "size": [
+          1021,
+          1038,
+          876
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Willow_B": {
+        "label": "Willow B",
+        "mass": 18.28,
+        "materials": [
+          "Velvet",
+          "Walnut",
+          "Brass"
+        ],
+        "colliders": 31,
+        "center": [
+          62,
+          23,
+          364
+        ],
+        "size": [
+          970,
+          935,
+          876
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Saddle_chair": {
+        "label": "Saddle chair",
+        "mass": 17.843,
+        "materials": [
+          "Leather",
+          "Walnut"
+        ],
+        "colliders": 10,
+        "center": [
+          79,
+          -13,
+          370
+        ],
+        "size": [
+          808,
+          784,
+          801
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Leather_pouf": {
+        "label": "Leather pouf",
+        "mass": 9.102,
+        "materials": [
+          "Leather",
+          "Walnut"
+        ],
+        "colliders": 6,
+        "center": [
+          0,
+          0,
+          260
+        ],
+        "size": [
+          677,
+          740,
+          398
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Pebble_A": {
+        "label": "Pebble A",
+        "mass": 8.24,
+        "materials": [
+          "Metal",
+          "Rubber"
+        ],
+        "colliders": 24,
+        "center": [
+          -1,
+          -2,
+          416
+        ],
+        "size": [
+          781,
+          794,
+          424
+        ],
+        "static": 0.753,
+        "dynamic": 0.6476,
+        "bounce": 0.018
+      },
+      "Pebble_B": {
+        "label": "Pebble B",
+        "mass": 5.875,
+        "materials": [
+          "Metal",
+          "Rubber"
+        ],
+        "colliders": 24,
+        "center": [
+          0,
+          -1,
+          316
+        ],
+        "size": [
+          594,
+          561,
+          325
+        ],
+        "static": 0.753,
+        "dynamic": 0.6476,
+        "bounce": 0.018
+      },
+      "Fireplace": {
+        "label": "Fireplace",
+        "mass": null,
+        "materials": [
+          "Coated metal",
+          "Metal",
+          "Plaster",
+          "Paint"
+        ],
+        "colliders": 10,
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Stained_glass": {
+        "label": "Stained glass",
+        "mass": 2.985,
+        "materials": [
+          "Glass",
+          "Metal"
+        ],
+        "colliders": 5,
+        "center": [
+          0,
+          0,
+          239
+        ],
+        "size": [
+          638,
+          38,
+          478
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Mantel_candle": {
+        "label": "Mantel candle",
+        "mass": 0.364,
+        "materials": [
+          "Ceramic",
+          "Walnut"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          39
+        ],
+        "size": [
+          120,
+          120,
+          86
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Stove": {
+        "label": "Stove",
+        "mass": null,
+        "materials": [
+          "Coated metal",
+          "Metal",
+          "Glass"
+        ],
+        "colliders": 29,
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Ash_pan": {
+        "label": "Ash pan",
+        "mass": 2.08,
+        "materials": [
+          "Metal",
+          "Coated metal"
+        ],
+        "colliders": 5,
+        "center": [
+          0,
+          154,
+          -15
+        ],
+        "size": [
+          334,
+          353,
+          91
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 0.267,
+          "effort": 160.0,
+          "damping": 12.0
+        }
+      },
+      "Stove_door": {
+        "label": "Stove door",
+        "mass": 4.69,
+        "materials": [
+          "Glass",
+          "Coated metal",
+          "Metal"
+        ],
+        "colliders": 6,
+        "center": [
+          273,
+          12,
+          0
+        ],
+        "size": [
+          549,
+          48,
+          426
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 109,
+          "effort": 80.0,
+          "damping": 0.04381
+        }
+      },
+      "Stove_latch": {
+        "label": "Stove latch",
+        "mass": 0.18,
+        "materials": [
+          "Metal"
+        ],
+        "colliders": 2,
+        "center": [
+          0,
+          -9,
+          -39
+        ],
+        "size": [
+          22,
+          27,
+          103
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 89,
+          "effort": 8.0,
+          "damping": 0.00126
+        }
+      },
+      "Oak_log0": {
+        "label": "Oak log0",
+        "mass": 0.37,
+        "materials": [
+          "Bark",
+          "Walnut",
+          "Oak"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          44
+        ],
+        "size": [
+          284,
+          93,
+          88
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Oak_log1": {
+        "label": "Oak log1",
+        "mass": 0.449,
+        "materials": [
+          "Bark",
+          "Walnut",
+          "Oak"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          44
+        ],
+        "size": [
+          346,
+          93,
+          88
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Oak_log2": {
+        "label": "Oak log2",
+        "mass": 0.528,
+        "materials": [
+          "Bark",
+          "Walnut",
+          "Oak"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          44
+        ],
+        "size": [
+          318,
+          93,
+          88
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Small_print": {
+        "label": "Small print",
+        "mass": null,
+        "materials": [
+          "Metal",
+          "Paper"
+        ],
+        "colliders": 1,
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Low_side_table": {
+        "label": "Low side table",
+        "mass": 6.71,
+        "materials": [
+          "Oak",
+          "Walnut",
+          "Leather"
+        ],
+        "colliders": 16,
+        "center": [
+          0,
+          0,
+          290
+        ],
+        "size": [
+          455,
+          393,
+          431
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Storage_cube": {
+        "label": "Storage cube",
+        "mass": 11.71,
+        "materials": [
+          "Fabric"
+        ],
+        "colliders": 5,
+        "center": [
+          0,
+          0,
+          201
+        ],
+        "size": [
+          528,
+          484,
+          483
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Cube_lid": {
+        "label": "Cube lid",
+        "mass": 2.78,
+        "materials": [
+          "Walnut"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          -233,
+          7
+        ],
+        "size": [
+          540,
+          494,
+          31
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 92,
+          "effort": 23.0,
+          "damping": 0.02147
+        }
+      },
+      "Areca": {
+        "label": "Areca",
+        "mass": 6.41,
+        "materials": [
+          "Wicker",
+          "Leaf",
+          "Stone"
+        ],
+        "colliders": 44,
+        "center": [
+          0,
+          0,
+          198
+        ],
+        "size": [
+          622,
+          594,
+          1410
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Bay_window": {
+        "label": "Bay window",
+        "mass": null,
+        "materials": [
+          "Glass",
+          "Paint",
+          "Metal",
+          "Clay",
+          "Wood",
+          "Plaster"
+        ],
+        "colliders": 46,
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Transom0_sash_0": {
+        "label": "Transom0 sash 0",
+        "mass": 7.0,
+        "materials": [
+          "Paint",
+          "Brass",
+          "Glass"
+        ],
+        "colliders": 1,
+        "center": [
+          139,
+          -126,
+          0
+        ],
+        "size": [
+          273,
+          330,
+          690
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 82,
+          "effort": 80.0,
+          "damping": 0.06283
+        }
+      },
+      "Transom1_sash_0": {
+        "label": "Transom1 sash 0",
+        "mass": 7.0,
+        "materials": [
+          "Paint",
+          "Brass",
+          "Glass"
+        ],
+        "colliders": 1,
+        "center": [
+          24,
+          -488,
+          0
+        ],
+        "size": [
+          76,
+          979,
+          690
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 82,
+          "effort": 80.0,
+          "damping": 0.06283
+        }
+      },
+      "Transom2_sash_0": {
+        "label": "Transom2 sash 0",
+        "mass": 7.0,
+        "materials": [
+          "Paint",
+          "Brass",
+          "Glass"
+        ],
+        "colliders": 1,
+        "center": [
+          -110,
+          -183,
+          0
+        ],
+        "size": [
+          316,
+          362,
+          690
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": false,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lo": 0,
+          "hi": 82,
+          "effort": 80.0,
+          "damping": 0.06283
+        }
+      },
+      "Drapery__1": {
+        "label": "Drapery -1",
+        "mass": 3.839,
+        "materials": [
+          "Linen"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          1462
+        ],
+        "size": [
+          110,
+          545,
+          2946
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 1.23,
+          "effort": 160.0,
+          "damping": 18.0
+        }
+      },
+      "Drapery_1": {
+        "label": "Drapery 1",
+        "mass": 3.839,
+        "materials": [
+          "Linen"
+        ],
+        "colliders": 1,
+        "center": [
+          0,
+          0,
+          1462
+        ],
+        "size": [
+          110,
+          545,
+          2946
+        ],
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018,
+        "joint": {
+          "slide": true,
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lo": 0,
+          "hi": 1.23,
+          "effort": 160.0,
+          "damping": 18.0
+        }
+      },
+      "Pendant0": {
+        "label": "Pendant0",
+        "mass": null,
+        "materials": [
+          "Brass",
+          "Glass",
+          "Metal"
+        ],
+        "colliders": 4,
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Pendant1": {
+        "label": "Pendant1",
+        "mass": null,
+        "materials": [
+          "Brass",
+          "Glass",
+          "Metal"
+        ],
+        "colliders": 4,
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Pendant2": {
+        "label": "Pendant2",
+        "mass": null,
+        "materials": [
+          "Brass",
+          "Glass",
+          "Metal"
+        ],
+        "colliders": 4,
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      },
+      "Pendant3": {
+        "label": "Pendant3",
+        "mass": null,
+        "materials": [
+          "Brass",
+          "Glass",
+          "Metal"
+        ],
+        "colliders": 4,
+        "static": 0.63,
+        "dynamic": 0.5418,
+        "bounce": 0.018
+      }
+    }
+  }
+}

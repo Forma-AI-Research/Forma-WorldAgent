@@ -1,0 +1,17 @@
+{
+  "review_limits": {
+    "inventory": 2,
+    "module": 4,
+    "geometry": 3,
+    "draft": 4,
+    "final": 3,
+    "usd": 2,
+    "pilot": 2,
+    "full": 2,
+    "rtx": 2,
+    "migration": 2
+  },
+  "recover_exact_generation": true,
+  "recover_programs_after_outage": true,
+  "recover_source_after_budget": true
+}

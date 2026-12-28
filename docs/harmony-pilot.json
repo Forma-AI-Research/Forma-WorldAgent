@@ -1,0 +1,965 @@
+{
+  "schema": 1,
+  "scenes": {
+    "easy/bedroom_03": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.0606244,
+        "minutes": 32.4762,
+        "nClip": 0.054153
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 6.2748132,
+        "minutes": 61.18922074238459,
+        "nClip": 0.14367914199829102
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 3.8421512,
+        "minutes": 25.961586101849875,
+        "nClip": 0.09275537729263306
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 11.373896,
+        "minutes": 52.00719515879949,
+        "nClip": 0.0650336742401123
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 0.765098,
+        "minutes": 10.374472110982364,
+        "nClip": 0.11225169897079468
+      }
+    },
+    "easy/dining_room_10": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.317172,
+        "minutes": 35.5485,
+        "nClip": 0.04351365566253662
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 5.5704156,
+        "minutes": 33.13913847605387,
+        "nClip": 0.15584558248519897
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.5403272,
+        "minutes": 32.77989313205083,
+        "nClip": 0.0882454514503479
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 21.0650152,
+        "minutes": 59.86348504225413,
+        "nClip": 0.039248526096343994
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.4308228,
+        "minutes": 14.073205252015033,
+        "nClip": 0.13830876350402832
+      }
+    },
+    "easy/living_room_68": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 4.062026,
+        "minutes": 32.7953,
+        "nClip": 0.043074190616607666
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 7.5081776,
+        "minutes": 24.86597224473953,
+        "nClip": 0.13091641664505005
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 5.0104604,
+        "minutes": 38.421035575866696,
+        "nClip": 0.09992861747741699
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 13.9585808,
+        "minutes": 43.582962322235105,
+        "nClip": 0.031801819801330566
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 0.53974,
+        "minutes": 9.56311509811591,
+        "nClip": 0.1147342324256897
+      }
+    },
+    "easy/living_room_53": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 4.28379,
+        "minutes": 39.6538,
+        "nClip": 0.04568970203399658
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 10.9110404,
+        "minutes": 51.61819651524226,
+        "nClip": 0.12858563661575317
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 9.083394,
+        "minutes": 72.13448640108109,
+        "nClip": 0.06721711158752441
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 14.8573704,
+        "minutes": 57.42001191775004,
+        "nClip": 0.03570365905761719
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 2.738286,
+        "minutes": 34.638933991266335,
+        "nClip": 0.12643444538116455
+      }
+    },
+    "easy/living_room_28": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 3.97766,
+        "minutes": 27.1396,
+        "nClip": 0.05383521318435669
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 11.994342,
+        "minutes": 47.789132702350614,
+        "nClip": 0.16644996404647827
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 5.11205,
+        "minutes": 34.87340281804403,
+        "nClip": 0.06233125925064087
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 12.4188844,
+        "minutes": 52.72861120700836,
+        "nClip": 0.045868515968322754
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 6.227456,
+        "minutes": 40.74339049819973,
+        "nClip": 0.17673081159591675
+      }
+    },
+    "easy/living_room_57": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.081188,
+        "minutes": 37.5691,
+        "nClip": 0.033298492431640625
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 38.652246,
+        "minutes": 162.0965367714564,
+        "nClip": 0.07034868001937866
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 5.8042988,
+        "minutes": 43.91927063862483,
+        "nClip": 0.04485195875167847
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 17.0021248,
+        "minutes": 71.12684405644735,
+        "nClip": 0.03040754795074463
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.534488,
+        "minutes": 20.995328046916985,
+        "nClip": 0.10402524471282959
+      }
+    },
+    "easy/living_room_08": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 4.1975572,
+        "minutes": 36.5839,
+        "nClip": 0.052339255809783936
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 7.519722,
+        "minutes": 57.97275789578756,
+        "nClip": 0.09389877319335938
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 9.43248,
+        "minutes": 89.91708091894786,
+        "nClip": 0.047339797019958496
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 17.623854,
+        "minutes": 67.48221935431162,
+        "nClip": 0.039474546909332275
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 2.383946,
+        "minutes": 23.12050958283362,
+        "nClip": 0.09907549619674683
+      }
+    },
+    "easy/living_room_76": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.64318,
+        "minutes": 41.2984,
+        "nClip": 0.052943
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 8.5172272,
+        "minutes": 46.52163675228755,
+        "nClip": 0.13113170862197876
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 3.4831008,
+        "minutes": 27.264144396781923,
+        "nClip": 0.25808215141296387
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 16.8643028,
+        "minutes": 60.72269481023152,
+        "nClip": 0.08251136541366577
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.379964,
+        "minutes": 18.47329460303299,
+        "nClip": 0.14722466468811035
+      }
+    },
+    "easy/living_room_67": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 4.519606,
+        "minutes": 38.4375,
+        "nClip": 0.047931
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 5.8887448,
+        "minutes": 31.333172603448233,
+        "nClip": 0.1009168028831482
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 5.0866132,
+        "minutes": 35.45836812257767,
+        "nClip": 0.30808866024017334
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 14.5020176,
+        "minutes": 53.49951373736064,
+        "nClip": 0.05467277765274048
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.2590104,
+        "minutes": 20.012950536600936,
+        "nClip": 0.14572614431381226
+      }
+    },
+    "easy/living_room_10": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 3.8374312,
+        "minutes": 29.3653,
+        "nClip": 0.05265086889266968
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 9.5159028,
+        "minutes": 41.19472805658976,
+        "nClip": 0.09851682186126709
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 5.6932456,
+        "minutes": 46.73446743885676,
+        "nClip": 0.038950979709625244
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 14.0141364,
+        "minutes": 71.6777756690979,
+        "nClip": 0.034889400005340576
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.540458,
+        "minutes": 28.492589583750426,
+        "nClip": 0.15187311172485352
+      }
+    },
+    "medium/bathroom_02": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 6.585004,
+        "minutes": 33.4592,
+        "nClip": 0.05000710487365723
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 30.0777108,
+        "minutes": 295.9279981891314,
+        "nClip": 0.09023571014404297
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 5.2319328,
+        "minutes": 37.63064078887304,
+        "nClip": 0.11969912052154541
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 16.020288,
+        "minutes": 64.97090005079905,
+        "nClip": 0.02534663677215576
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.685652,
+        "minutes": 23.416700976867773,
+        "nClip": 0.1614300012588501
+      }
+    },
+    "medium/bedroom_49": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 6.574074,
+        "minutes": 41.3287,
+        "nClip": 0.054691
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 13.3728888,
+        "minutes": 116.97017068465551,
+        "nClip": 0.09887689352035522
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 7.725658,
+        "minutes": 71.10067029396693,
+        "nClip": 0.08105069398880005
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 17.7385424,
+        "minutes": 52.637665708859764,
+        "nClip": 0.0836787223815918
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 2.7764952,
+        "minutes": 39.139141502165394,
+        "nClip": 0.16311603784561157
+      }
+    },
+    "medium/living_room_91": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.46871,
+        "minutes": 37.5427,
+        "nClip": 0.05290377140045166
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 13.9352416,
+        "minutes": 63.740973452727,
+        "nClip": 0.09078407287597656
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.862852,
+        "minutes": 38.7123871366183,
+        "nClip": 0.08098667860031128
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 13.802624,
+        "minutes": 54.61779482762019,
+        "nClip": 0.04186868667602539
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.547168,
+        "minutes": 16.416945571865654,
+        "nClip": 0.1637493371963501
+      }
+    },
+    "medium/office_01": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 7.1414348,
+        "minutes": 37.5946,
+        "nClip": 0.047363340854644775
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 21.3373712,
+        "minutes": 329.05197991927463,
+        "nClip": 0.06269091367721558
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.188092,
+        "minutes": 25.349212117989858,
+        "nClip": 0.05690056085586548
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 15.1710548,
+        "minutes": 66.89925498167673,
+        "nClip": 0.031035900115966797
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 5.10514,
+        "minutes": 44.68215069810006,
+        "nClip": 0.09634959697723389
+      }
+    },
+    "medium/scene_04": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.52142,
+        "minutes": 42.1683,
+        "nClip": 0.072462
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 10.0838648,
+        "minutes": 88.36672780116399,
+        "nClip": 0.13732212781906128
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.1178068,
+        "minutes": 28.624134512742362,
+        "nClip": 0.30718177556991577
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 13.3943408,
+        "minutes": 72.5918457309405,
+        "nClip": 0.029233694076538086
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.36608,
+        "minutes": 19.29908662516779,
+        "nClip": 0.2151772379875183
+      }
+    },
+    "medium/bedroom_62": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 4.816582,
+        "minutes": 31.3576,
+        "nClip": 0.040186941623687744
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 13.7125092,
+        "minutes": 55.49017587105433,
+        "nClip": 0.07978165149688721
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 3.57607,
+        "minutes": 24.65528332789739,
+        "nClip": 0.056678593158721924
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 15.8294692,
+        "minutes": 73.05270578066508,
+        "nClip": 0.036421120166778564
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 6.477262,
+        "minutes": 57.1906486162489,
+        "nClip": 0.1622476577758789
+      }
+    },
+    "medium/bedroom_70": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.421154,
+        "minutes": 42.6935,
+        "nClip": 0.04430454969406128
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 11.944432,
+        "minutes": 116.24281735022863,
+        "nClip": 0.07490265369415283
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 6.6949048,
+        "minutes": 65.09694520632426,
+        "nClip": 0.061424076557159424
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 13.0297532,
+        "minutes": 62.20649381875992,
+        "nClip": 0.07150387763977051
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.732212,
+        "minutes": 23.47311251478192,
+        "nClip": 0.11622005701065063
+      }
+    },
+    "medium/bedroom_76": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.24274,
+        "minutes": 43.1783,
+        "nClip": 0.05633270740509033
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 9.5896364,
+        "minutes": 82.73311686118444,
+        "nClip": 0.12848985195159912
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.103662,
+        "minutes": 32.862393565972646,
+        "nClip": 0.32102346420288086
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 16.0308028,
+        "minutes": 91.65699170827865,
+        "nClip": 0.07308155298233032
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.36646,
+        "minutes": 15.046659203116239,
+        "nClip": 0.22507303953170776
+      }
+    },
+    "medium/bedroom_12": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 6.91362,
+        "minutes": 34.7926,
+        "nClip": 0.07254296541213989
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 13.1951132,
+        "minutes": 65.26603089968363,
+        "nClip": 0.09796547889709473
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 6.1075316,
+        "minutes": 51.5222140232722,
+        "nClip": 0.07391327619552612
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 17.0642004,
+        "minutes": 68.40288745562235,
+        "nClip": 0.07125341892242432
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 2.688978,
+        "minutes": 36.31698494246618,
+        "nClip": 0.12365537881851196
+      }
+    },
+    "medium/bedroom_39": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 6.92654,
+        "minutes": 39.5247,
+        "nClip": 0.069153
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 15.3036212,
+        "minutes": 165.82265258232752,
+        "nClip": 0.20996558666229248
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 5.31106,
+        "minutes": 36.88517884413401,
+        "nClip": 0.08792191743850708
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 17.011318,
+        "minutes": 67.90155053138733,
+        "nClip": 0.0607450008392334
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.90264,
+        "minutes": 25.73584522928383,
+        "nClip": 0.29972851276397705
+      }
+    },
+    "complicated/bathroom_08": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.66017,
+        "minutes": 29.1498,
+        "nClip": 0.06995993852615356
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 10.9012276,
+        "minutes": 45.42048769394557,
+        "nClip": 0.12651139497756958
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 3.7304176,
+        "minutes": 25.184134765466055,
+        "nClip": 0.2539651393890381
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 13.6437332,
+        "minutes": 56.70469975868861,
+        "nClip": 0.05343508720397949
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.55899,
+        "minutes": 15.281316103951152,
+        "nClip": 0.26198309659957886
+      }
+    },
+    "complicated/bedroom_111": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.736788,
+        "minutes": 35.8321,
+        "nClip": 0.06775712966918945
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 11.0519016,
+        "minutes": 59.756737597783406,
+        "nClip": 0.07805150747299194
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 3.7735172,
+        "minutes": 23.88266903559367,
+        "nClip": 0.055712223052978516
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 15.2274804,
+        "minutes": 68.92329714695613,
+        "nClip": 0.09016287326812744
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.358078,
+        "minutes": 18.15084812033262,
+        "nClip": 0.13550889492034912
+      }
+    },
+    "complicated/dining_room_16": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 6.238512,
+        "minutes": 37.2395,
+        "nClip": 0.105394
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 15.182756,
+        "minutes": 60.96457573970159,
+        "nClip": 0.17886614799499512
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 7.1890076,
+        "minutes": 46.96384912331899,
+        "nClip": 0.46445900201797485
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 26.1504132,
+        "minutes": 61.38116990327835,
+        "nClip": 0.14240878820419312
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 3.43156,
+        "minutes": 35.17505376186649,
+        "nClip": 0.1877347230911255
+      }
+    },
+    "complicated/hallway_01": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 7.26376,
+        "minutes": 45.7931,
+        "nClip": 0.121572
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 11.9509348,
+        "minutes": 99.06193987925847,
+        "nClip": 0.18371903896331787
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 5.34047,
+        "minutes": 41.241683673858645,
+        "nClip": 0.15456366539001465
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 22.9664404,
+        "minutes": 69.91107931931813,
+        "nClip": 0.09867727756500244
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 9.612994,
+        "minutes": 79.31443806188375,
+        "nClip": 0.21794819831848145
+      }
+    },
+    "complicated/kitchen_01": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 7.1309032,
+        "minutes": 39.7619,
+        "nClip": 0.071739
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 15.288118,
+        "minutes": 211.58628240823745,
+        "nClip": 0.0932847261428833
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.5617532,
+        "minutes": 29.690146724383037,
+        "nClip": 0.25794410705566406
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 14.9081224,
+        "minutes": 73.32626623709997,
+        "nClip": 0.02913767099380493
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 2.86764,
+        "minutes": 28.09068970043251,
+        "nClip": 0.42134153842926025
+      }
+    },
+    "complicated/living_room_133": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 6.409468,
+        "minutes": 35.5142,
+        "nClip": 0.074195
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 11.9981868,
+        "minutes": 115.10693016846975,
+        "nClip": 0.11410540342330933
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.1332052,
+        "minutes": 28.21306078831355,
+        "nClip": 0.3466944694519043
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 20.1238124,
+        "minutes": 75.60119116306305,
+        "nClip": 0.0404050350189209
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.6721784,
+        "minutes": 23.16817240061549,
+        "nClip": 0.28204476833343506
+      }
+    },
+    "complicated/office_08": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 4.01621,
+        "minutes": 24.1795,
+        "nClip": 0.08118373155593872
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 16.0464756,
+        "minutes": 290.2836036403974,
+        "nClip": 0.1403878927230835
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.0539068,
+        "minutes": 32.68381827672322,
+        "nClip": 0.08240199089050293
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 18.072164,
+        "minutes": 66.58259477217992,
+        "nClip": 0.046031951904296875
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 1.918322,
+        "minutes": 21.36987902286734,
+        "nClip": 0.18555092811584473
+      }
+    },
+    "complicated/scene_06": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.2280588,
+        "minutes": 35.2586,
+        "nClip": 0.05348527431488037
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 20.7836448,
+        "minutes": 576.6526987751325,
+        "nClip": 0.22602272033691406
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.4212792,
+        "minutes": 28.279160002867382,
+        "nClip": 0.07464128732681274
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 23.10087,
+        "minutes": 70.04570435682932,
+        "nClip": 0.11716175079345703
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 2.537614,
+        "minutes": 30.813716003199808,
+        "nClip": 0.16523677110671997
+      }
+    },
+    "complicated/living_room_110": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 5.97749,
+        "minutes": 37.4218,
+        "nClip": 0.076328
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 12.0700744,
+        "minutes": 57.837117803096774,
+        "nClip": 0.1784878373146057
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.0531644,
+        "minutes": 24.26007124980291,
+        "nClip": 0.13464057445526123
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 18.3016644,
+        "minutes": 73.7388197183609,
+        "nClip": 0.06778109073638916
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 3.969362,
+        "minutes": 46.75483892590079,
+        "nClip": 0.2671632766723633
+      }
+    },
+    "complicated/living_room_140": {
+      "Ours": {
+        "status": "REVIEW",
+        "costUsd": 7.092866,
+        "minutes": 47.2963,
+        "nClip": 0.058927714824676514
+      },
+      "Artisan": {
+        "status": "PASS",
+        "costUsd": 20.6324524,
+        "minutes": 160.79002376794816,
+        "nClip": 0.0637248158454895
+      },
+      "Real2Worlds2Real": {
+        "status": "PASS",
+        "costUsd": 4.3997252,
+        "minutes": 36.23808812697728,
+        "nClip": 0.09298008680343628
+      },
+      "AHa-3D": {
+        "status": "REVIEW",
+        "costUsd": 19.465472,
+        "minutes": 76.7093256910642,
+        "nClip": 0.036177873611450195
+      },
+      "REST3D": {
+        "status": "REVIEW",
+        "costUsd": 2.6155256,
+        "minutes": 39.4392753231669,
+        "nClip": 0.18682873249053955
+      }
+    }
+  }
+}
